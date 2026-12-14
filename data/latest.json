@@ -984,7 +984,7 @@
       "pricecharting": {
         "as_of": "2026-12-14",
         "fetched": "2026-12-14",
-        "note": "PriceCharting's ungraded price came from a mismatched sale ($84.40); not the metal card's price.",
+        "note": "PriceCharting's ungraded price comes from a mismatched (non-metal) sale; it is not the metal card's price.",
         "reliable": false,
         "sales": [
           {
@@ -1243,7 +1243,7 @@
       "pricecharting": {
         "as_of": "2026-12-14",
         "fetched": "2026-12-14",
-        "note": "PriceCharting's page mixes in the regular Miss Fortune promo (it showed $13.47); not the metal card's price.",
+        "note": "PriceCharting's page mixes in sales of the cheap regular Miss Fortune promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
           {
@@ -2269,9 +2269,9 @@
       "allowed": true,
       "checked": "2026-12-14",
       "errors": {},
-      "fetched": 45,
+      "fetched": 0,
       "ok": true,
-      "skipped_fresh": 0
+      "skipped_fresh": 45
     },
     "tcgplayer": {
       "as_of": "2026-12-13T20:06:24+0000",
@@ -2281,5 +2281,5 @@
       "products": 49
     }
   },
-  "updated_at": "2026-12-14T18:51:23Z"
+  "updated_at": "2026-12-14T20:04:09Z"
 }
