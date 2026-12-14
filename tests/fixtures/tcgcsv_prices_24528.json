@@ -1,0 +1,42 @@
+{
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 662881,
+   "lowPrice": 16.99,
+   "midPrice": 26.0,
+   "highPrice": 199.99,
+   "marketPrice": 19.05,
+   "directLowPrice": null,
+   "subTypeName": "Foil"
+  },
+  {
+   "productId": 662882,
+   "lowPrice": 25.68,
+   "midPrice": 50.0,
+   "highPrice": 142.5,
+   "marketPrice": 36.74,
+   "directLowPrice": null,
+   "subTypeName": "Foil"
+  },
+  {
+   "productId": 689166,
+   "lowPrice": 8000.0,
+   "midPrice": 10000.0,
+   "highPrice": 15555.0,
+   "marketPrice": 2739.2,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  },
+  {
+   "productId": 689170,
+   "lowPrice": 12500.0,
+   "midPrice": 12500.0,
+   "highPrice": 12500.0,
+   "marketPrice": 10000.0,
+   "directLowPrice": null,
+   "subTypeName": "Normal"
+  }
+ ]
+}

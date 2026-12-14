@@ -1,0 +1,22 @@
+{
+ "totalItems": 95,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "categoryId": 89,
+   "name": "Riftbound League of Legends Trading Card Game",
+   "displayName": "Riftbound: League of Legends Trading Card Game"
+  },
+  {
+   "categoryId": 1,
+   "name": "Magic",
+   "displayName": "Magic: The Gathering"
+  },
+  {
+   "categoryId": 2,
+   "name": "YuGiOh",
+   "displayName": "YuGiOh"
+  }
+ ]
+}

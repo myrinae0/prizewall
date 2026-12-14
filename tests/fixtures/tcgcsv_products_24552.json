@@ -1,0 +1,41 @@
+{
+ "totalItems": 4,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 668439,
+   "name": "Heimerdinger, Inventor",
+   "cleanName": "Heimerdinger Inventor",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/668439_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24552,
+   "url": "https://www.tcgplayer.com/product/668439/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-heimerdinger-inventor",
+   "modifiedOn": "2026-10-02T12:45:49.813",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 692372,
+   "name": "Svellsongur",
+   "cleanName": "Svellsongur",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/692372_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24552,
+   "url": "https://www.tcgplayer.com/product/692372/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-svellsongur",
+   "modifiedOn": "2026-04-27T20:26:59.887",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": []
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "totalItems": 8,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 669250,
+   "name": "Kai'Sa, Daughter of the Void (Metal) (Best Of)",
+   "cleanName": "KaiSa Daughter of the Void Metal Best Of",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/669250_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/669250/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kaisa-daughter-of-the-void-metal-best-of",
+   "modifiedOn": "2026-08-12T20:24:56.873",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "247/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 689166,
+   "name": "Kai'Sa, Daughter of the Void (Metal) (Prize Wall)",
+   "cleanName": "KaiSa Daughter of the Void Metal Prize Wall",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/689166_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/689166/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kaisa-daughter-of-the-void-metal-prize-wall",
+   "modifiedOn": "2026-11-05T20:50:47.21",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "247/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 689170,
+   "name": "Ahri, Nine-Tailed Fox (Metal) (Prize Wall)",
+   "cleanName": "Ahri Nine Tailed Fox Metal Prize Wall",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/689170_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/689170/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ahri-nine-tailed-fox-metal-prize-wall",
+   "modifiedOn": "2026-12-01T16:02:38.703",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "255/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 696692,
+   "name": "Kha'Zix, Voidreaver (Metal) (Prize Wall)",
+   "cleanName": "KhaZix Voidreaver Metal Prize Wall",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/696692_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/696692/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-khazix-voidreaver-metal-prize-wall",
+   "modifiedOn": "2026-11-05T20:44:25.483",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "201/219"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 722794,
+   "name": "Jayce, Defender of Tomorrow (Metal) (Best Of)",
+   "cleanName": "Jayce Defender of Tomorrow Metal Best Of",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722794_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/722794/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-defender-of-tomorrow-metal-best-of",
+   "modifiedOn": "2026-10-07T16:10:26.613",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "149/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 722795,
+   "name": "Jayce, Defender of Tomorrow (Metal) (Prize Wall)",
+   "cleanName": "Jayce Defender of Tomorrow Metal Prize Wall",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/722795_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/722795/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-defender-of-tomorrow-metal-prize-wall",
+   "modifiedOn": "2026-10-07T16:10:51.12",
+   "imageCount": 0,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "149/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 662881,
+   "name": "Viktor, Leader",
+   "cleanName": "Viktor Leader",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/662881_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/662881/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-leader",
+   "modifiedOn": "2026-10-21T15:42:22.747",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "246/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Champion Unit"
+    }
+   ]
+  },
+  {
+   "productId": 662882,
+   "name": "Jinx, Rebel",
+   "cleanName": "Jinx Rebel",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/662882_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24528,
+   "url": "https://www.tcgplayer.com/product/662882/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jinx-rebel",
+   "modifiedOn": "2026-11-05T20:56:57.86",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "202/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Champion Unit"
+    }
+   ]
+  }
+ ]
+}

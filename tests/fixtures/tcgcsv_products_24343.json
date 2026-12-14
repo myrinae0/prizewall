@@ -1,0 +1,41 @@
+{
+ "totalItems": 16,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 655495,
+   "name": "Riftbound: League of Legends Arcane Box Set",
+   "cleanName": "Riftbound League of Legends Arcane Box Set",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/655495_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24343,
+   "url": "https://www.tcgplayer.com/product/655495/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-riftbound-league-of-legends-arcane-box-set",
+   "modifiedOn": "2026-02-11T05:10:10.187",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": "2026-02-10T00:00:00",
+    "note": null
+   },
+   "extendedData": []
+  },
+  {
+   "productId": 659765,
+   "name": "Ahri, Alluring (Launch Exclusive)",
+   "cleanName": "Ahri Alluring Launch Exclusive",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/659765_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24343,
+   "url": "https://www.tcgplayer.com/product/659765/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-ahri-alluring-launch-exclusive",
+   "modifiedOn": "2026-08-12T20:25:32.503",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": []
+  }
+ ]
+}
