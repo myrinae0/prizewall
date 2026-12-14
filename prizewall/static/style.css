@@ -65,7 +65,6 @@ th[aria-sort="ascending"]::after { content: " \25B2"; }
 .note { font-size: 0.78rem; color: var(--muted); margin-top: 2px; max-width: 28em; }
 .warn-text { color: var(--stale-fg); }
 .price { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.price.struck { text-decoration: line-through; opacity: 0.6; }
 .nodata { color: var(--muted); font-style: italic; font-size: 0.85rem; }
 .tag { display: inline-block; font-size: 0.7rem; padding: 0 6px; border-radius: 999px; line-height: 1.6; font-weight: 600; vertical-align: 1px; }
 .tag.sale, .tag.sold { background: var(--sale-bg); color: var(--sale-fg); }

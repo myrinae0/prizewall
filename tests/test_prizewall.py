@@ -336,6 +336,37 @@ class TestBuild(TempRepo):
         rec["tcgplayer"] = {"low": 1999.99}
         self.assertEqual(build.best_estimate(rec)["kind"], "ask")
 
+    def test_unreliable_pricecharting_numbers_hidden(self):
+        cards = [card("Miss Fortune, Bounty Hunter", "267/298", "Origins", 689176,
+                      "miss-fortune-bounty-hunter-prizewall-267", pricecharting_reliable=False,
+                      pricecharting_note="mixes in the regular promo")]
+        common.write_json(self.paths.cards, {"cards": cards})
+        common.write_json(self.paths.manual, {"entries": []})
+        cid = cards[0]["id"]
+        common.write_json(self.paths.latest, {"date": "2026-12-14", "updated_at": "2026-12-14T00:00:00Z",
+                                              "sources": {}, "cards": {cid: {
+            "tcgplayer": {"market": 1999.0, "low": 1999.99, "as_of": "2026-12-13", "stale": False},
+            "pricecharting": {"ungraded": 13.47, "reliable": False, "note": "mixes in the regular promo",
+                              "as_of": "2026-12-14", "stale": False, "volume": "1 sale per month",
+                              "url": "https://www.pricecharting.com/game/riftbound-promo/x",
+                              "sales": [{"date": "2026-12-01", "price": 13.65, "source": "eBay",
+                                         "title": "Miss Fortune Metal Prize Wall", "matches": True}]}}}})
+        page = self.build_site(run_update=False)
+        row = page[page.index('data-id="%s"' % cid):]
+        row = row[:row.index("</tr>")]
+        self.assertIn("Unreliable", row)
+        self.assertNotIn("13.47", row)
+        self.assertNotIn("13.65", row)
+        self.assertIn("PriceCharting</a>", row)
+        pub = common.read_json(os.path.join(self.paths.site, "data", "latest.json"))
+        mf = [c for c in pub["cards"] if c["id"] == cid][0]
+        self.assertIsNone(mf["pricecharting"]["ungraded"])
+        self.assertEqual(mf["pricecharting"]["sales"], [])
+        with open(os.path.join(self.paths.site, "data", "latest.json")) as fh:
+            raw = fh.read()
+        self.assertNotIn("13.47", raw)
+        self.assertNotIn("13.65", raw)
+
     def test_default_sort_highest_first(self):
         page = self.build_site()
         self.assertLess(page.index('data-id="ahri-nine-tailed-fox-255"'), page.index('data-id="jayce-defender-of-tomorrow-149"'))

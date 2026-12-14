@@ -172,11 +172,17 @@ def render_row(card, rec, history, end_date):
         l_html = _nodata()
     cells.append('<td class="c-tl" data-label="TCGplayer low ask">%s</td>' % l_html)
 
-    if pc.get("ungraded") is not None or pc.get("sales"):
+    if pc and not card.get("pricecharting_reliable", True):
+        pc = dict(pc, reliable=False, note=card.get("pricecharting_note") or pc.get("note"))
+    if pc and not pc.get("reliable", True):
+        # Flagged pages mix in other cards: show the warning, never their numbers.
+        p_html = ('<div class="note warn-text">Unreliable: %s</div><div class="sub">checked %s %s</div>' % (
+            esc(pc.get("note") or "this page may mix in a cheaper non-metal promo."),
+            esc(pc.get("as_of") or ""), _stale(pc)))
+    elif pc.get("ungraded") is not None or pc.get("sales"):
         parts = []
         if pc.get("ungraded") is not None:
-            parts.append('<div class="price%s">%s</div>' % ("" if pc.get("reliable", True) else " struck",
-                                                           esc(money(pc["ungraded"]))))
+            parts.append('<div class="price">%s</div>' % esc(money(pc["ungraded"])))
         else:
             parts.append(_nodata())
         sales = [s for s in pc.get("sales", []) if s.get("matches")]
@@ -187,10 +193,7 @@ def render_row(card, rec, history, end_date):
                                                     ", best offer" if s.get("best_offer") else ""))
         if pc.get("volume"):
             sub.append(esc(pc["volume"]))
-        parts.append('<div class="sub">%s %s</div>' % (" · ".join(sub), _stale(pc)))
-        if not pc.get("reliable", True):
-            parts.append('<div class="note warn-text">Unreliable: %s</div>' % esc(
-                pc.get("note") or "this page may mix in a cheaper non-metal promo."))
+        parts.append('<div class="sub">%s %s</div>' % (" \u00b7 ".join(sub), _stale(pc)))
         p_html = "".join(parts)
     else:
         p_html = _nodata()
@@ -338,6 +341,20 @@ def site_history(history):
     return {cid: pts for cid, pts in sorted(history.items())}
 
 
+def public_pricecharting(pc, card=None):
+    """The PriceCharting record as published. Unreliable pages lose their numbers."""
+    card = card or {}
+    if not pc or (pc.get("reliable", True) and card.get("pricecharting_reliable", True)):
+        return pc
+    out = dict(pc)
+    out["reliable"] = False
+    out["note"] = card.get("pricecharting_note") or pc.get("note")
+    out["ungraded"] = None
+    out["sales"] = []
+    out["volume"] = None
+    return out
+
+
 def build(paths=None, log=print):
     paths = paths or common.Paths()
     cards = update.load_cards(paths)["cards"]
@@ -363,7 +380,7 @@ def build(paths=None, log=print):
         rec = latest["cards"].get(card["id"], {})
         public["cards"].append({
             "id": card["id"], "title": card["title"], "set": card.get("set"), "number": card.get("number"),
-            "tcgplayer": rec.get("tcgplayer"), "pricecharting": rec.get("pricecharting"),
+            "tcgplayer": rec.get("tcgplayer"), "pricecharting": public_pricecharting(rec.get("pricecharting"), card),
             "manual": rec.get("manual") or [], "best_estimate": best_estimate(rec),
         })
     common.write_json(os.path.join(paths.site, "data", "latest.json"), public, compact=True)
