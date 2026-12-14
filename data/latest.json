@@ -1,0 +1,2285 @@
+{
+  "cards": {
+    "ahri-nine-tailed-fox-255": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "PriceCharting's page mixes in sales of the cheap regular Ahri promo; its ungraded price is not the metal card's.",
+        "reliable": false,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-18",
+            "matches": false,
+            "price": 391.1,
+            "source": "eBay",
+            "title": "Ahri - Nine-Tailed Fox 255/298 - Riftbound Organized Play Promotional Cards (NM) 255/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-09-13",
+            "matches": false,
+            "price": 121.5,
+            "source": "eBay",
+            "title": "Ahri Nine-Tailed Fox 255/298 - Riftbound TCG - Near Mint Rare Foil Legend 255/298"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-08-06",
+            "matches": false,
+            "price": 350.0,
+            "source": "eBay",
+            "title": "Ahri Nine Tailed Fox Riftbound Organized Play Promo (OPP) NM/M 255/298 255/298"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-07-25",
+            "matches": false,
+            "price": 420.69,
+            "source": "eBay",
+            "title": "Ahri - Nine-Tailed Fox - Riftbound Organized Play Promotional Cards #255"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-07-24",
+            "matches": true,
+            "price": 15500.0,
+            "source": "eBay",
+            "title": "Riftbound TCG Ahri Plated Metal Prizewall 255/298 #298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-24",
+            "matches": true,
+            "price": 13424.34,
+            "source": "eBay",
+            "title": "Riftbound TCG Ahri Origins Plated Metal Prizewall 255/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-20",
+            "matches": false,
+            "price": 231.9,
+            "source": "eBay",
+            "title": "Riftbound League of Legends Ahri Nine Tailed Fox 255/298 OGNX Release Promo"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-07-19",
+            "matches": true,
+            "price": 12500.0,
+            "source": "eBay",
+            "title": "Riftbound METAL Card – Ahri Nine-Tailed Fox - Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-19",
+            "matches": false,
+            "price": 118.5,
+            "source": "eBay",
+            "title": "2025 Riftbound Origins Ahri Release Event Prize Promo #255"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-17",
+            "matches": false,
+            "price": 511.0,
+            "source": "eBay",
+            "title": "Ahri Nine Tailed Fox Riftbound promo in package"
+          }
+        ],
+        "stale": false,
+        "ungraded": 370.55,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/ahri-prizewall-255",
+        "volume": "1 sale per week"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 12500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689170_200w.jpg",
+        "low": 12500.0,
+        "market": 10000.0,
+        "mid": 12500.0,
+        "product_name": "Ahri, Nine-Tailed Fox (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689170"
+      }
+    },
+    "akali-rogue-assassin-139": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 7000.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722791_200w.jpg",
+        "low": 7000.0,
+        "market": null,
+        "mid": 7000.0,
+        "product_name": "Akali, Rogue Assassin (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722791"
+      }
+    },
+    "ambessa-matriarch-of-war-153": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-10-30",
+            "matches": true,
+            "price": 1100.0,
+            "source": "eBay",
+            "title": "【Prize Wall】Riftbound League of Legends TCG #153 Ambessa Legend - METAL PRO RD44"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-10-22",
+            "matches": true,
+            "price": 1057.12,
+            "source": "eBay",
+            "title": "PLATED Riftbound Ambessa Matriarch of War 153/166 PRIZE WALL METAL"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1078.56,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/ambessa-matriarch-of-war-prize-wall-153",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2000.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722793_200w.jpg",
+        "low": 2000.0,
+        "market": null,
+        "mid": 2000.0,
+        "product_name": "Ambessa, Matriarch of War (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722793"
+      }
+    },
+    "annie-dark-child-17": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-10-04",
+            "matches": true,
+            "price": 4418.48,
+            "source": "TCGplayer",
+            "title": "Annie, Dark Child (Metal) (Prize Wall) #17 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 4418.48,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/annie-dark-child-prize-wall-17",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4350.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_200w.jpg",
+        "low": 4350.0,
+        "market": 2706.16,
+        "mid": 4350.0,
+        "product_name": "Annie, Dark Child (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689178"
+      }
+    },
+    "azir-emperor-of-the-sands-197": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-28",
+            "matches": true,
+            "price": 2000.0,
+            "source": "TCGplayer",
+            "title": "Azir, Emperor of the Sands (Metal) (Prize Wall) #197 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-09-23",
+            "matches": true,
+            "price": 1349.98,
+            "source": "TCGplayer",
+            "title": "Azir, Emperor of the Sands (Metal) (Prize Wall) #197 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-22",
+            "matches": true,
+            "price": 2200.0,
+            "source": "eBay",
+            "title": "Azir Emperor of the Sands Metal Prize Wall Prizewall Riftbound"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-03",
+            "matches": true,
+            "price": 1350.0,
+            "source": "TCGplayer",
+            "title": "Azir - Emperor of the Sands (Metal) (Prize Wall) #197 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-29",
+            "matches": true,
+            "price": 1200.0,
+            "source": "TCGplayer",
+            "title": "Azir - Emperor of the Sands (Metal) (Prize Wall) #197 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1674.99,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/azir-emperor-of-the-sands-prize-wall-197",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2650.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_200w.jpg",
+        "low": 2499.99,
+        "market": 1399.76,
+        "mid": 2575.0,
+        "product_name": "Azir, Emperor of the Sands (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689183"
+      }
+    },
+    "darius-hand-of-noxus-253": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-23",
+            "matches": true,
+            "price": 1199.99,
+            "source": "TCGplayer",
+            "title": "Darius, Hand of Noxus (Metal) (Prize Wall) #253 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-14",
+            "matches": true,
+            "price": 1199.99,
+            "source": "TCGplayer",
+            "title": "Darius - Hand of Noxus (Metal) (Prize Wall) #253 Near Mint English Prizewall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1199.99,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/darius-hand-of-noxus-prizewall-253",
+        "volume": "5 sales per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689169_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Darius, Hand of Noxus (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689169"
+      }
+    },
+    "diana-scorn-of-the-moon-197": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-28",
+            "matches": true,
+            "price": 2382.62,
+            "source": "eBay",
+            "title": "Riftbound - Diana Scorn Of The Moon - Metal Plated Legend - Prize Wall 197 / 219 P"
+          }
+        ],
+        "stale": false,
+        "ungraded": 2382.62,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/diana-scorn-of-the-moon-prize-wall-197",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696689_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Diana, Scorn of the Moon (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696689"
+      }
+    },
+    "draven-glorious-executioner-185": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-10",
+            "matches": true,
+            "price": 2200.0,
+            "source": "TCGplayer",
+            "title": "Draven - Glorious Executioner (Metal) (Prize Wall) #185 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 2200.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/draven-glorious-executioner-prize-wall-185",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4166.83,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_200w.jpg",
+        "low": 2000.95,
+        "market": 2200.0,
+        "mid": 2450.0,
+        "product_name": "Draven, Glorious Executioner (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689184"
+      }
+    },
+    "ekko-boy-who-shattered-time-139": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "evelynn-agonys-embrace-153": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "ezreal-prodigal-explorer-199": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-08-27",
+            "matches": true,
+            "price": 1681.85,
+            "source": "eBay",
+            "title": "Riftbound - Ezreal - Prodigal Explorer - Metal Legend (Prize Wall)"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1681.85,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/ezreal-prodigal-explorer-prize-wall-199",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3499.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_200w.jpg",
+        "low": 2499.2,
+        "market": null,
+        "mid": 2500.0,
+        "product_name": "Ezreal, Prodigal Explorer (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689185"
+      }
+    },
+    "fiora-grand-duelist-205": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-19",
+            "matches": true,
+            "price": 1575.0,
+            "source": "eBay",
+            "title": "2026 Riftbound SFD En Prizewall Metal Grad Duelist #205/221 Fiora"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1575.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/fiora-grand-duelist-prize-wall-205",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_200w.jpg",
+        "low": 1600.0,
+        "market": 817.32,
+        "mid": 2500.0,
+        "product_name": "Fiora, Grand Duelist (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689186"
+      }
+    },
+    "garen-might-of-demacia-23": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-05",
+            "matches": true,
+            "price": 1999.99,
+            "source": "TCGplayer",
+            "title": "Garen, Might of Demacia (Metal) (Prize Wall) #23 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1999.99,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/garen-might-of-demacia-prize-wall-23",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689181_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Garen, Might of Demacia (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689181"
+      }
+    },
+    "irelia-blade-dancer-195": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-28",
+            "matches": true,
+            "price": 3877.79,
+            "source": "eBay",
+            "title": "SPD 195/221 Irelia Blade Dancer Prize Wall Metal Card Riftbound TCG English 195/221"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-09-03",
+            "matches": true,
+            "price": 3571.69,
+            "source": "eBay",
+            "title": "SPD 195/221 Irelia Blade Dancer Prize Wall Metal Card Riftbound TCG NM English 195/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-22",
+            "matches": true,
+            "price": 3500.0,
+            "source": "TCGplayer",
+            "title": "Irelia - Blade Dancer (Metal) (Prize Wall) #195 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 3600.92,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/irelia-blade-dancer-prize-wall-195",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 5500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_200w.jpg",
+        "low": 5500.0,
+        "market": 3500.0,
+        "mid": 5500.0,
+        "product_name": "Irelia, Blade Dancer (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689187"
+      }
+    },
+    "ivern-green-father-195": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/ivern-green-father-prize-wall-195",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1900.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696690_200w.jpg",
+        "low": 1800.0,
+        "market": null,
+        "mid": 1850.0,
+        "product_name": "Ivern, Green Father (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696690"
+      }
+    },
+    "jarvan-iv-exemplar-of-demacia-155": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "jax-grandmaster-at-arms-193": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-10-07",
+            "matches": true,
+            "price": 2499.99,
+            "source": "TCGplayer",
+            "title": "Jax, Grandmaster At Arms (Metal) (Prize Wall) #193 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-29",
+            "matches": true,
+            "price": 1100.0,
+            "source": "TCGplayer",
+            "title": "Jax - Grandmaster At Arms (Metal) (Prize Wall) #193 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-20",
+            "matches": true,
+            "price": 1199.95,
+            "source": "TCGplayer",
+            "title": "Jax - Grandmaster At Arms (Metal) (Prize Wall) #193 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1546.5,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/jax-grandmaster-at-arms-prize-wall-193",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689188_200w.jpg",
+        "low": 2399.99,
+        "market": 1462.49,
+        "mid": 2450.0,
+        "product_name": "Jax, Grandmaster At Arms (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689188"
+      }
+    },
+    "jayce-defender-of-tomorrow-149": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-22",
+            "matches": true,
+            "price": 2617.68,
+            "source": "eBay",
+            "title": "Jayce Metal Card Plated Legend Defender Of Tomorrow Riftbound Prize Wall #149"
+          }
+        ],
+        "stale": false,
+        "ungraded": 2617.68,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/jayce-defender-of-tomorrow-prize-wall-149",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722795_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Jayce, Defender of Tomorrow (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722795"
+      }
+    },
+    "jhin-virtuoso-181": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": 1300.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/jhin-virtuoso-prize-wall-181",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2000.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696691_200w.jpg",
+        "low": 2000.0,
+        "market": 1300.0,
+        "mid": 2000.0,
+        "product_name": "Jhin, Virtuoso (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696691"
+      }
+    },
+    "jinx-loose-cannon-251": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-08-29",
+            "matches": true,
+            "price": 5000.0,
+            "source": "eBay",
+            "title": "Riftbound League of Legends OGN Origins Prizewall Jinx Loose Canon Metal #251"
+          }
+        ],
+        "stale": false,
+        "ungraded": 5000.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/jinx-loose-cannon-prize-wall-251",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689168_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Jinx, Loose Cannon (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689168"
+      }
+    },
+    "kaisa-daughter-of-the-void-247": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "PriceCharting's ungraded price may include a non-metal sale (far below TCGplayer).",
+        "reliable": false,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-11-23",
+            "matches": false,
+            "price": 1750.0,
+            "source": "eBay",
+            "title": "2025 Riftbound League of Legends Kai'Sa Daughter the Void Rare #247/298"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-11-14",
+            "matches": false,
+            "price": 102.73,
+            "source": "eBay",
+            "title": "Riftbound Kai'Sa Daughter of the Void OGN 247/298 NM Foil Promo Release Event 247/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-10-26",
+            "matches": false,
+            "price": 50.98,
+            "source": "eBay",
+            "title": "1x Kai'Sa - Daughter of the Void - 247/298 - Promo - Foil NM-Mint Riftbound TCG: 247/298"
+          }
+        ],
+        "stale": false,
+        "ungraded": 913.54,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/kai%27sa-daughter-of-the-void-prize-wall-247",
+        "volume": "2 sales per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 15555.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689166_200w.jpg",
+        "low": 8000.0,
+        "market": 2739.2,
+        "mid": 10000.0,
+        "product_name": "Kai'Sa, Daughter of the Void (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689166"
+      }
+    },
+    "kennen-heart-of-the-tempest-155": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-20",
+            "matches": true,
+            "price": 1982.1,
+            "source": "eBay",
+            "title": "Riftbound Plated Legend (Prize Wall) - Kennen Heart of Tempest #023"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1982.1,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/kennen-heart-of-the-tempest-prize-wall-155",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2999.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722810_200w.jpg",
+        "low": 1599.0,
+        "market": null,
+        "mid": 2299.5,
+        "product_name": "Kennen, Heart of the Tempest (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722810"
+      }
+    },
+    "khazix-voidreaver-201": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-11-11",
+            "matches": true,
+            "price": 1000.0,
+            "source": "eBay",
+            "title": "Riftbound Unleashed - Kha’zix Voidreaver Prize Wall Metal Card English 201/219"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1000.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/kha%27zix-voidreaver-prize-wall-201",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696692_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Kha'Zix, Voidreaver (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696692"
+      }
+    },
+    "ksante-pride-of-nazumah-147": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "leblanc-deceiver-199": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-07-22",
+            "matches": true,
+            "price": 2400.0,
+            "source": "TCGplayer",
+            "title": "LeBlanc - Deceiver (Metal) (Prize Wall) #199 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 2400.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/leblanc-deceiver-prize-wall-199",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3400.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_200w.jpg",
+        "low": 3000.0,
+        "market": 2400.0,
+        "mid": 3200.0,
+        "product_name": "LeBlanc, Deceiver (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696693"
+      }
+    },
+    "lee-sin-blind-monk-257": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": 1025.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/lee-sin-blind-monk-prize-wall-257",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4999.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689171_200w.jpg",
+        "low": 2999.99,
+        "market": 1024.98,
+        "mid": 3500.0,
+        "product_name": "Lee Sin, Blind Monk (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689171"
+      }
+    },
+    "leona-radiant-dawn-261": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3763.6,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689173_200w.jpg",
+        "low": 2150.0,
+        "market": 1499.99,
+        "mid": 2900.0,
+        "product_name": "Leona, Radiant Dawn (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689173"
+      }
+    },
+    "lillia-bashful-bloom-189": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-09-28",
+            "matches": true,
+            "price": 1488.11,
+            "source": "eBay",
+            "title": "Riftbound League of Legends TCG #189 Lillia Legend - METAL PROMO Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1488.11,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/lillia-bashful-bloom-prize-wall-189",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696694_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Lillia, Bashful Bloom (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696694"
+      }
+    },
+    "lucian-purifier-183": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1299.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689189_200w.jpg",
+        "low": 1000.0,
+        "market": 1348.75,
+        "mid": 1250.0,
+        "product_name": "Lucian, Purifier (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689189"
+      }
+    },
+    "lux-lady-of-luminosity-21": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "PriceCharting's ungraded price came from a mismatched sale ($84.40); not the metal card's price.",
+        "reliable": false,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-12-12",
+            "matches": false,
+            "price": 37.95,
+            "source": "eBay",
+            "title": "Riftbound (FOIL Lux: Lady of Luminosity PROMO) NM, Nexus Night, OGS 21/24"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-15",
+            "matches": false,
+            "price": 36.93,
+            "source": "eBay",
+            "title": "LUX LADY OF LUMINOSITY RIFTBOUND OGN 14 2025 NEXUS NIGHTS PROMO FOIL ENGLISH"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-09-09",
+            "matches": false,
+            "price": 90.0,
+            "source": "eBay",
+            "title": "Riftbound Lux Lady of Luminosity RARE Nexus Night Promo Foil OGS-021/024 NM 021/024"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-09-09",
+            "matches": false,
+            "price": 50.0,
+            "source": "eBay",
+            "title": "Riftbound Lux, Lady of Luminosity Promo Foil 021/024 Nexus Night 021/024"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-09-08",
+            "matches": false,
+            "price": 55.0,
+            "source": "eBay",
+            "title": "Riftbound Lux, Lady of Luminosity Promo Foil 021/024 Nexus Night 021/024"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-30",
+            "matches": false,
+            "price": 110.0,
+            "source": "eBay",
+            "title": "Riftbound Lux Lady of Luminosity Promo Foil 021/024"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-26",
+            "matches": false,
+            "price": 105.0,
+            "source": "eBay",
+            "title": "Riftbound Lux Lady of Luminosity Promo Foil 021/024"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-17",
+            "matches": true,
+            "price": 3600.0,
+            "source": "eBay",
+            "title": "Lux Lady of Luminosity | Metal Prizewall Card | Riftbound League Of Legends 021/024"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-08-05",
+            "matches": false,
+            "price": 77.79,
+            "source": "eBay",
+            "title": "Lux - Lady of Luminosity Foil Promo Riftbound Organized Play Promotional Cards 021/024"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-08-04",
+            "matches": false,
+            "price": 56.57,
+            "source": "eBay",
+            "title": "Lux - Lady of Luminosity Foil Promo Riftbound Organized Play Promotional Cards 021/024"
+          }
+        ],
+        "stale": false,
+        "ungraded": 84.4,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/lux-lady-of-luminosity-prize-wall-21",
+        "volume": "1 sale per week"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 7000.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689180_200w.jpg",
+        "low": 4999.99,
+        "market": 2200.0,
+        "mid": 6000.0,
+        "product_name": "Lux, Lady of Luminosity (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689180"
+      }
+    },
+    "master-yi-wuju-bladesman-19": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-11-02",
+            "matches": true,
+            "price": 3025.0,
+            "source": "eBay",
+            "title": "Metal Master Yi - Wuju Bladesman Prize Wall Riftbound Promo OGN 019/024"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-10-08",
+            "matches": true,
+            "price": 3050.0,
+            "source": "eBay",
+            "title": "Master Yi - Wuju Bladesman (Prize Wall) - Riftbound Promo OGN 019/024"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-21",
+            "matches": true,
+            "price": 2300.0,
+            "source": "TCGplayer",
+            "title": "Master Yi - Wuju Bladesman (Metal) (Prize Wall) #19 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-20",
+            "matches": true,
+            "price": 2314.54,
+            "source": "TCGplayer",
+            "title": "Master Yi - Wuju Bladesman (Metal) (Prize Wall) #19 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 3025.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/master-yi-wuju-bladesman-prize-wall-19",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 6666.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689179_200w.jpg",
+        "low": 3999.99,
+        "market": 2222.91,
+        "mid": 4000.0,
+        "product_name": "Master Yi, Wuju Bladesman (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689179"
+      }
+    },
+    "master-yi-wuju-master-191": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-11-30",
+            "matches": true,
+            "price": 800.0,
+            "source": "eBay",
+            "title": "Master Yi - Wuju Master - Riftbound Prize Wall Plated Metal Card - RQ Promo 191/219"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-26",
+            "matches": false,
+            "price": 40.0,
+            "source": "eBay",
+            "title": "Riftbound Unleashed 6 Pre-Rift Deck Ivern, Kha'zix, Diana, Jhin, Yi, Vi Sealed"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-23",
+            "matches": true,
+            "price": 1100.0,
+            "source": "eBay",
+            "title": "Master Yi - Wuju Master - Riftbound Prize Wall Plated Metal Card - RQ Promo 191/219"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-27",
+            "matches": true,
+            "price": 2085.84,
+            "source": "eBay",
+            "title": "Master Yi - Wuju Master - Riftbound Prize Wall Plated Metal Card - RQ Promo"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-25",
+            "matches": true,
+            "price": 1350.0,
+            "source": "eBay",
+            "title": "Master Yi - Wuju Master - Riftbound Prize Wall Plated Metal Card - RQ Promo 191/219"
+          }
+        ],
+        "stale": false,
+        "ungraded": 800.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/master-yi-wuju-master-prize-wall-191",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696695_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Master Yi, Wuju Master (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696695"
+      }
+    },
+    "mel-souls-reflection-151": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/mel-soul%27s-reflection-prize-wall-151",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2499.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722814_200w.jpg",
+        "low": 2499.99,
+        "market": null,
+        "mid": 2499.99,
+        "product_name": "Mel, Soul's Reflection (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722814"
+      }
+    },
+    "miss-fortune-bounty-hunter-267": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "PriceCharting's page mixes in the regular Miss Fortune promo (it showed $13.47); not the metal card's price.",
+        "reliable": false,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-12-07",
+            "matches": true,
+            "price": 13.65,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-12-01",
+            "matches": true,
+            "price": 12.8,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-30",
+            "matches": true,
+            "price": 13.0,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-29",
+            "matches": true,
+            "price": 13.85,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-28",
+            "matches": true,
+            "price": 13.85,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-19",
+            "matches": true,
+            "price": 12.0,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-18",
+            "matches": true,
+            "price": 12.99,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-16",
+            "matches": true,
+            "price": 12.99,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-15",
+            "matches": true,
+            "price": 12.99,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-11-12",
+            "matches": true,
+            "price": 12.99,
+            "source": "TCGplayer",
+            "title": "Miss Fortune, Bounty Hunter #267 Near Mint English Prizewall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 13.47,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/miss-fortune-bounty-hunter-prizewall-267",
+        "volume": "2 sales per week"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4164.84,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689176_200w.jpg",
+        "low": 1999.99,
+        "market": 1999.0,
+        "mid": 2950.0,
+        "product_name": "Miss Fortune, Bounty Hunter (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689176"
+      }
+    },
+    "mordekaiser-iron-revenant-143": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "nasus-curator-of-the-sands-145": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/nasus-curator-of-the-sands-prize-wall-145",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722816_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Nasus, Curator of the Sands (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722816"
+      }
+    },
+    "orianna-lady-of-clockwork-145": {
+      "manual": [
+        {
+          "card": "orianna-lady-of-clockwork-145",
+          "currency": "EUR",
+          "date": "2026-12-14",
+          "kind": "ask",
+          "note": "14 listed; asking price, not sold",
+          "price": 1090.0,
+          "source": "Cardmarket",
+          "url": "https://www.cardmarket.com/en/Riftbound/Cards/Orianna-Lady-of-Clockwork/Versions"
+        }
+      ],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "ornn-fire-below-the-mountain-189": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/ornn-fire-below-the-mountain-prize-wall-189",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689190_200w.jpg",
+        "low": 1699.99,
+        "market": null,
+        "mid": 1998.89,
+        "product_name": "Ornn, Fire Below the Mountain (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689190"
+      }
+    },
+    "poppy-keeper-of-the-hammer-203": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-11-13",
+            "matches": true,
+            "price": 881.84,
+            "source": "eBay",
+            "title": "Riftbound - Poppy, Keeper of the Hammer (Plated Promo) - RC Stuttgart Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 881.84,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/poppy-keeper-of-the-hammer-prize-wall-203",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1550.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_200w.jpg",
+        "low": 1499.95,
+        "market": null,
+        "mid": 1524.98,
+        "product_name": "Poppy, Keeper of the Hammer (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696696"
+      }
+    },
+    "pyke-bloodharbor-ripper-185": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-24",
+            "matches": true,
+            "price": 1700.0,
+            "source": "TCGplayer",
+            "title": "Pyke, Bloodharbor Ripper (Metal) (Prize Wall) #185 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-22",
+            "matches": true,
+            "price": 1200.0,
+            "source": "TCGplayer",
+            "title": "Pyke - Bloodharbor Ripper (Metal) (Prize Wall) #185 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1450.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/pyke-bloodharbor-ripper-prize-wall-185",
+        "volume": "5 sales per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Pyke, Bloodharbor Ripper (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696697"
+      }
+    },
+    "reksai-void-burrower-187": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-03",
+            "matches": true,
+            "price": 1100.0,
+            "source": "TCGplayer",
+            "title": "Rek'sai - Void Burrower (Metal) (Prize Wall) #187 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-07-28",
+            "matches": true,
+            "price": 1600.0,
+            "source": "eBay",
+            "title": "Riftbound Rek'Sai Prize Wall METAL Card Spiritforged 187/221 NM LoL TCG 187/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-23",
+            "matches": true,
+            "price": 1150.0,
+            "source": "TCGplayer",
+            "title": "Rek'sai - Void Burrower (Metal) (Prize Wall) #187 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-17",
+            "matches": true,
+            "price": 999.0,
+            "source": "TCGplayer",
+            "title": "Rek'sai - Void Burrower (Metal) (Prize Wall) #187 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-14",
+            "matches": true,
+            "price": 949.99,
+            "source": "TCGplayer",
+            "title": "Rek'sai - Void Burrower (Metal) (Prize Wall) #187 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1112.5,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/rek%27sai-void-burrower-prize-wall-187",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689191_200w.jpg",
+        "low": 1349.0,
+        "market": 1049.75,
+        "mid": 1500.0,
+        "product_name": "Rek'sai, Void Burrower (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689191"
+      }
+    },
+    "renata-glasc-chem-baroness-201": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": true,
+            "date": "2026-08-19",
+            "matches": true,
+            "price": 1591.07,
+            "source": "eBay",
+            "title": "Riftbound Plated Legend Renata Glasc Chem-baroness Metal Card Regional Exclusive 201/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-17",
+            "matches": true,
+            "price": 2300.0,
+            "source": "eBay",
+            "title": "Riftbound Plated Legend Renata Glasc Chem-baroness Metal Card Regional Exclusive 201/221"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-08-12",
+            "matches": true,
+            "price": 1700.0,
+            "source": "eBay",
+            "title": "Riftbound Plated Legend Renata Glasc Chem-baroness Metal Card Regional Exclusive 201/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-04",
+            "matches": true,
+            "price": 1700.0,
+            "source": "TCGplayer",
+            "title": "Renata Glasc - Chem-Baroness (Metal) (Prize Wall) #201 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-13",
+            "matches": true,
+            "price": 810.0,
+            "source": "eBay",
+            "title": "RENATA GLASC CHEM-BARONESS Riftbound METAL Card Prize Wall Promo SEALED 201/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-06-14",
+            "matches": true,
+            "price": 615.0,
+            "source": "eBay",
+            "title": "Riftbound RENATA GLASC CHEM-BARONESS METAL Card Las Vegas Prize Wall Promo"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-04-24",
+            "matches": true,
+            "price": 775.0,
+            "source": "eBay",
+            "title": "Riftbound METAL Card - Renata Glasc Chem-Baroness - Prize Wall Exclusive 201/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-03-23",
+            "matches": true,
+            "price": 890.0,
+            "source": "eBay",
+            "title": "Riftbound RENATA GLASC CHEM-BARONESS METAL Card Las Vegas Prize Wall Promo"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-03-23",
+            "matches": true,
+            "price": 820.0,
+            "source": "eBay",
+            "title": "Riftbound RENATA GLASC CHEM-BARONESS METAL Card Las Vegas Prize Wall Promo"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1680.28,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/renata-glasc-chem-baroness-prize-wall-201",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1999.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689182_200w.jpg",
+        "low": 1999.99,
+        "market": 1275.0,
+        "mid": 1999.99,
+        "product_name": "Renata Glasc, Chem-Baroness (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689182"
+      }
+    },
+    "renekton-butcher-of-the-sands-141": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/renekton-butcher-of-the-sands-prize-wall-141",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2000.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722820_200w.jpg",
+        "low": 1799.99,
+        "market": null,
+        "mid": 1900.0,
+        "product_name": "Renekton, Butcher of the Sands (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722820"
+      }
+    },
+    "rengar-pridestalker-183": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-04",
+            "matches": true,
+            "price": 1300.0,
+            "source": "TCGplayer",
+            "title": "Rengar - Pridestalker (Metal) (Prize Wall) #183 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1300.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/rengar-pridestalker-prize-wall-183",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696698_200w.jpg",
+        "low": 2400.0,
+        "market": 1275.0,
+        "mid": 2450.0,
+        "product_name": "Rengar, Pridestalker (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696698"
+      }
+    },
+    "riven-the-exile-149": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "rumble-mechanized-menace-181": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-10-13",
+            "matches": true,
+            "price": 1550.0,
+            "source": "TCGplayer",
+            "title": "Rumble, Mechanized Menace (Metal) (Prize Wall) #181 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-13",
+            "matches": true,
+            "price": 1399.99,
+            "source": "TCGplayer",
+            "title": "Rumble, Mechanized Menace (Metal) (Prize Wall) #181 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-12",
+            "matches": true,
+            "price": 1300.0,
+            "source": "TCGplayer",
+            "title": "Rumble - Mechanized Menace (Metal) (Prize Wall) #181 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-08",
+            "matches": true,
+            "price": 1300.0,
+            "source": "TCGplayer",
+            "title": "Rumble - Mechanized Menace (Metal) (Prize Wall) #181 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1412.11,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/rumble-mechanized-menace-prize-wall-181",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4234.05,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689192_200w.jpg",
+        "low": 2150.0,
+        "market": 1387.5,
+        "mid": 3192.03,
+        "product_name": "Rumble, Mechanized Menace (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689192"
+      }
+    },
+    "seraphine-starry-eyed-songstress-151": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    },
+    "sett-the-boss-269": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-11-21",
+            "matches": false,
+            "price": 99.99,
+            "source": "eBay",
+            "title": "Riftbound Origins Sett - The Boss Release Event Promo"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-09-27",
+            "matches": true,
+            "price": 1586.93,
+            "source": "TCGplayer",
+            "title": "Sett, The Boss (Metal) (Prize Wall) #269 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-09-22",
+            "matches": true,
+            "price": 1737.71,
+            "source": "eBay",
+            "title": "Riftbound Sett The Boss Plated Legend Prize Wall #269"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-17",
+            "matches": true,
+            "price": 1797.74,
+            "source": "TCGplayer",
+            "title": "Sett, The Boss (Metal) (Prize Wall) #269 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-15",
+            "matches": true,
+            "price": 1799.99,
+            "source": "TCGplayer",
+            "title": "Sett, The Boss (Metal) (Prize Wall) #269 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-05",
+            "matches": true,
+            "price": 1700.0,
+            "source": "TCGplayer",
+            "title": "Sett - The Boss (Metal) (Prize Wall) #269 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1586.93,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/sett-the-boss-prize-wall-269",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3999.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689177_200w.jpg",
+        "low": 1799.69,
+        "market": 1586.93,
+        "mid": 2799.5,
+        "product_name": "Sett, The Boss (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689177"
+      }
+    },
+    "shen-eye-of-twilight-147": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/shen-eye-of-twilight-prize-wall-147",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2300.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722829_200w.jpg",
+        "low": 2300.0,
+        "market": null,
+        "mid": 2300.0,
+        "product_name": "Shen, Eye of Twilight (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722829"
+      }
+    },
+    "sivir-battle-mistress-203": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-27",
+            "matches": true,
+            "price": 1755.74,
+            "source": "eBay",
+            "title": "Sivir - Battle Mistress 203/221 - Riftbound Promo - Metal Prizewall (NM) 203/221"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-11",
+            "matches": true,
+            "price": 2500.0,
+            "source": "eBay",
+            "title": "Sivir - Battle Mistress (Metal) (Prize Wall) - Riftbound Atlanta Regional (OPP) #SFD 202"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-04",
+            "matches": true,
+            "price": 2000.0,
+            "source": "TCGplayer",
+            "title": "Sivir - Battle Mistress (Metal) (Prize Wall) #203 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-19",
+            "matches": true,
+            "price": 1199.0,
+            "source": "TCGplayer",
+            "title": "Sivir Battle Mistress Metal Prize Wall - BGS 9.5 #203 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-14",
+            "matches": true,
+            "price": 949.95,
+            "source": "TCGplayer",
+            "title": "Sivir - Battle Mistress (Metal) (Prize Wall) #203 Near Mint English Prizewall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1755.74,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/sivir-battle-mistress-prizewall-203",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3763.6,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689193_200w.jpg",
+        "low": 3763.6,
+        "market": 1499.98,
+        "mid": 3763.6,
+        "product_name": "Sivir, Battle Mistress (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689193"
+      }
+    },
+    "teemo-swift-scout-263": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-07-18",
+            "matches": true,
+            "price": 6000.0,
+            "source": "TCGplayer",
+            "title": "Teemo - Swift Scout (Metal) (Prize Wall) #263 Near Mint English Prizewall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-10",
+            "matches": true,
+            "price": 2199.99,
+            "source": "TCGplayer",
+            "title": "Teemo - Swift Scout (Metal) (Prize Wall) #263 Near Mint English Prizewall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 4100.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/teemo-swift-scout-prizewall-263",
+        "volume": "5 sales per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 7500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689174_200w.jpg",
+        "low": 6500.0,
+        "market": 4400.0,
+        "mid": 7000.0,
+        "product_name": "Teemo, Swift Scout (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689174"
+      }
+    },
+    "vex-gloomist-193": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-08-16",
+            "matches": true,
+            "price": 1600.0,
+            "source": "TCGplayer",
+            "title": "Vex, Gloomist (Metal) (Prize Wall) #193 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1600.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/vex-gloomist-prize-wall-193",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 1981.09,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696700_200w.jpg",
+        "low": 1981.09,
+        "market": 1600.0,
+        "mid": 1981.09,
+        "product_name": "Vex, Gloomist (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696700"
+      }
+    },
+    "vi-piltover-enforcer-187": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [],
+        "stale": false,
+        "ungraded": null,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/vi-piltover-enforcer-prize-wall-187",
+        "volume": "rare"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 2800.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/696701_200w.jpg",
+        "low": 2800.0,
+        "market": null,
+        "mid": 2800.0,
+        "product_name": "Vi, Piltover Enforcer (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/696701"
+      }
+    },
+    "viktor-herald-of-the-arcane-265": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-10-02",
+            "matches": true,
+            "price": 2250.0,
+            "source": "eBay",
+            "title": "2025 Riftbound Metal Viktor Legend Prize Wall Regional Promo Card"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-10",
+            "matches": true,
+            "price": 3274.29,
+            "source": "eBay",
+            "title": "Riftbound Viktor Herald of the Arcane Metal Prize Wall Promo OGN 265/298 265/298"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-08-04",
+            "matches": true,
+            "price": 2679.0,
+            "source": "eBay",
+            "title": "Riftbound Viktor Herald of the Arcane Metal Prize Wall Promo OGN 265/298 265/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-17",
+            "matches": true,
+            "price": 2000.0,
+            "source": "TCGplayer",
+            "title": "Viktor - Herald of the Arcane (Metal) (Prize Wall) #265 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-17",
+            "matches": true,
+            "price": 2000.0,
+            "source": "TCGplayer",
+            "title": "Viktor - Herald of the Arcane (Metal) (Prize Wall) #265 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-16",
+            "matches": true,
+            "price": 2143.2,
+            "source": "eBay",
+            "title": "Riftbound Viktor Herald of the Arcane Metal Prize Wall Promo OGN 265/298 265/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-11",
+            "matches": true,
+            "price": 1499.99,
+            "source": "TCGplayer",
+            "title": "Viktor - Herald of the Arcane (Metal) (Prize Wall) #265 Near Mint English Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-11",
+            "matches": true,
+            "price": 1499.99,
+            "source": "TCGplayer",
+            "title": "Viktor - Herald of the Arcane (Metal) (Prize Wall) #265 Near Mint English Prize Wall"
+          }
+        ],
+        "stale": false,
+        "ungraded": 2250.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/viktor-herald-of-the-arcane-prize-wall-265",
+        "volume": "2 sales per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 3763.6,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689175_200w.jpg",
+        "low": 2500.0,
+        "market": 1750.0,
+        "mid": 2990.0,
+        "product_name": "Viktor, Herald of the Arcane (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689175"
+      }
+    },
+    "volibear-relentless-storm-249": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-07",
+            "matches": true,
+            "price": 1775.0,
+            "source": "eBay",
+            "title": "Volibear - Relentless Storm (Metal) 249/298 PRIZE WALL CARD RIFTBOUND 249/298"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-08-02",
+            "matches": true,
+            "price": 1499.99,
+            "source": "TCGplayer",
+            "title": "Volibear - Relentless Storm (Metal) (Prize Wall) #249 Near Mint English Metal Prize Wall"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-07-11",
+            "matches": true,
+            "price": 1099.99,
+            "source": "eBay",
+            "title": "Riftbound TCG METAL Card Volibear Relentless Storm Prize Wall Exclusive 🔥 249/298 P"
+          }
+        ],
+        "stale": false,
+        "ungraded": 1503.62,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/volibear-relentless-storm-metal-prize-wall-249",
+        "volume": "1 sale per month"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 4999.99,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689167_200w.jpg",
+        "low": 2599.99,
+        "market": 1283.31,
+        "mid": 3417.02,
+        "product_name": "Volibear, Relentless Storm (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689167"
+      }
+    },
+    "yasuo-unforgiven-259": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": 5500.0,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/689172_200w.jpg",
+        "low": 5500.0,
+        "market": 2732.33,
+        "mid": 5500.0,
+        "product_name": "Yasuo, Unforgiven (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/689172"
+      }
+    },
+    "zed-master-of-shadows-143": {
+      "manual": [],
+      "pricecharting": {
+        "as_of": "2026-12-14",
+        "fetched": "2026-12-14",
+        "note": "",
+        "reliable": true,
+        "sales": [
+          {
+            "best_offer": false,
+            "date": "2026-09-17",
+            "matches": true,
+            "price": 3200.0,
+            "source": "eBay",
+            "title": "Riftbound Plated Legend Zed, Master of Shadows Prize Wall Metal Card 143/166"
+          }
+        ],
+        "stale": false,
+        "ungraded": 3200.0,
+        "url": "https://www.pricecharting.com/game/riftbound-promo/zed-master-of-shadows-prize-wall-143",
+        "volume": "1 sale per year"
+      },
+      "tcgplayer": {
+        "as_of": "2026-12-13T20:06:24+0000",
+        "fetched": "2026-12-14",
+        "high": null,
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722830_200w.jpg",
+        "low": null,
+        "market": null,
+        "mid": null,
+        "product_name": "Zed, Master of Shadows (Metal) (Prize Wall)",
+        "stale": false,
+        "url": "https://www.tcgplayer.com/product/722830"
+      }
+    },
+    "ziggs-hexplosives-expert-141": {
+      "manual": [],
+      "pricecharting": null,
+      "tcgplayer": null
+    }
+  },
+  "date": "2026-12-14",
+  "sources": {
+    "pricecharting": {
+      "allowed": true,
+      "checked": "2026-12-14",
+      "errors": {},
+      "fetched": 45,
+      "ok": true,
+      "skipped_fresh": 0
+    },
+    "tcgplayer": {
+      "as_of": "2026-12-13T20:06:24+0000",
+      "checked": "2026-12-14",
+      "errors": [],
+      "ok": true,
+      "products": 49
+    }
+  },
+  "updated_at": "2026-12-14T18:51:23Z"
+}
