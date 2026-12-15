@@ -3,8 +3,8 @@
     "ahri-nine-tailed-fox-255": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "PriceCharting's page mixes in sales of the cheap regular Ahri promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -95,8 +95,8 @@
         "volume": "1 sale per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 12500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689170_200w.jpg",
         "low": 12500.0,
@@ -111,8 +111,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722791_200w.jpg",
         "low": 7000.0,
@@ -126,8 +126,8 @@
     "ambessa-matriarch-of-war-153": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -154,8 +154,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722793_200w.jpg",
         "low": 2000.0,
@@ -169,8 +169,8 @@
     "annie-dark-child-17": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -189,8 +189,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4350.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_200w.jpg",
         "low": 4350.0,
@@ -204,8 +204,8 @@
     "azir-emperor-of-the-sands-197": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -256,8 +256,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2650.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_200w.jpg",
         "low": 2499.99,
@@ -271,8 +271,8 @@
     "darius-hand-of-noxus-253": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -299,13 +299,13 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
-        "high": null,
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
+        "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689169_200w.jpg",
-        "low": null,
-        "market": null,
-        "mid": null,
+        "low": 2800.0,
+        "market": 1199.99,
+        "mid": 2800.0,
         "product_name": "Darius, Hand of Noxus (Metal) (Prize Wall)",
         "stale": false,
         "url": "https://www.tcgplayer.com/product/689169"
@@ -314,8 +314,8 @@
     "diana-scorn-of-the-moon-197": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -334,13 +334,13 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
-        "high": null,
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
+        "high": 3500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696689_200w.jpg",
-        "low": null,
-        "market": null,
-        "mid": null,
+        "low": 3500.0,
+        "market": 1899.99,
+        "mid": 3500.0,
         "product_name": "Diana, Scorn of the Moon (Metal) (Prize Wall)",
         "stale": false,
         "url": "https://www.tcgplayer.com/product/696689"
@@ -349,8 +349,8 @@
     "draven-glorious-executioner-185": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -369,8 +369,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4166.83,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_200w.jpg",
         "low": 2000.95,
@@ -394,8 +394,8 @@
     "ezreal-prodigal-explorer-199": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -414,8 +414,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_200w.jpg",
         "low": 2499.2,
@@ -429,8 +429,8 @@
     "fiora-grand-duelist-205": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -449,8 +449,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_200w.jpg",
         "low": 1600.0,
@@ -464,8 +464,8 @@
     "garen-might-of-demacia-23": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -484,8 +484,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689181_200w.jpg",
         "low": null,
@@ -499,8 +499,8 @@
     "irelia-blade-dancer-195": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -535,8 +535,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_200w.jpg",
         "low": 5500.0,
@@ -550,8 +550,8 @@
     "ivern-green-father-195": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -561,8 +561,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1900.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696690_200w.jpg",
         "low": 1800.0,
@@ -581,8 +581,8 @@
     "jax-grandmaster-at-arms-193": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -617,8 +617,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689188_200w.jpg",
         "low": 2399.99,
@@ -632,8 +632,8 @@
     "jayce-defender-of-tomorrow-149": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -652,8 +652,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722795_200w.jpg",
         "low": null,
@@ -667,8 +667,8 @@
     "jhin-virtuoso-181": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -678,8 +678,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696691_200w.jpg",
         "low": 2000.0,
@@ -693,8 +693,8 @@
     "jinx-loose-cannon-251": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -713,8 +713,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689168_200w.jpg",
         "low": null,
@@ -728,8 +728,8 @@
     "kaisa-daughter-of-the-void-247": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "PriceCharting's ungraded price may include a non-metal sale (far below TCGplayer).",
         "reliable": false,
         "sales": [
@@ -764,8 +764,8 @@
         "volume": "2 sales per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 15555.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689166_200w.jpg",
         "low": 8000.0,
@@ -779,8 +779,8 @@
     "kennen-heart-of-the-tempest-155": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -799,8 +799,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722810_200w.jpg",
         "low": 1999.98,
@@ -814,8 +814,8 @@
     "khazix-voidreaver-201": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -834,13 +834,13 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
-        "high": null,
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
+        "high": 2400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696692_200w.jpg",
-        "low": null,
+        "low": 2400.0,
         "market": null,
-        "mid": null,
+        "mid": 2400.0,
         "product_name": "Kha'Zix, Voidreaver (Metal) (Prize Wall)",
         "stale": false,
         "url": "https://www.tcgplayer.com/product/696692"
@@ -854,8 +854,8 @@
     "leblanc-deceiver-199": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -874,8 +874,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_200w.jpg",
         "low": 3000.0,
@@ -889,8 +889,8 @@
     "lee-sin-blind-monk-257": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -900,13 +900,13 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689171_200w.jpg",
         "low": 2999.99,
         "market": 1024.98,
-        "mid": 3500.0,
+        "mid": 4249.0,
         "product_name": "Lee Sin, Blind Monk (Metal) (Prize Wall)",
         "stale": false,
         "url": "https://www.tcgplayer.com/product/689171"
@@ -916,8 +916,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689173_200w.jpg",
         "low": 2150.0,
@@ -931,8 +931,8 @@
     "lillia-bashful-bloom-189": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -951,8 +951,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696694_200w.jpg",
         "low": null,
@@ -967,8 +967,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1299.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689189_200w.jpg",
         "low": 900.0,
@@ -982,8 +982,8 @@
     "lux-lady-of-luminosity-21": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "PriceCharting's ungraded price comes from a mismatched (non-metal) sale; it is not the metal card's price.",
         "reliable": false,
         "sales": [
@@ -1074,8 +1074,8 @@
         "volume": "1 sale per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689180_200w.jpg",
         "low": 4999.99,
@@ -1089,8 +1089,8 @@
     "master-yi-wuju-bladesman-19": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1133,8 +1133,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 6666.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689179_200w.jpg",
         "low": 3999.99,
@@ -1148,8 +1148,8 @@
     "master-yi-wuju-master-191": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1200,8 +1200,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696695_200w.jpg",
         "low": null,
@@ -1215,8 +1215,8 @@
     "mel-souls-reflection-151": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1226,8 +1226,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722814_200w.jpg",
         "low": 2499.99,
@@ -1241,8 +1241,8 @@
     "miss-fortune-bounty-hunter-267": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "PriceCharting's page mixes in sales of the cheap regular Miss Fortune promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -1328,13 +1328,13 @@
           }
         ],
         "stale": false,
-        "ungraded": 13.47,
+        "ungraded": 13.41,
         "url": "https://www.pricecharting.com/game/riftbound-promo/miss-fortune-bounty-hunter-prizewall-267",
         "volume": "2 sales per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4164.84,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689176_200w.jpg",
         "low": 1999.99,
@@ -1353,8 +1353,8 @@
     "nasus-curator-of-the-sands-145": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1364,8 +1364,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722816_200w.jpg",
         "low": null,
@@ -1395,8 +1395,8 @@
     "ornn-fire-below-the-mountain-189": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1406,8 +1406,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689190_200w.jpg",
         "low": 1699.99,
@@ -1421,8 +1421,8 @@
     "poppy-keeper-of-the-hammer-203": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1441,8 +1441,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1550.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_200w.jpg",
         "low": 1499.95,
@@ -1456,8 +1456,8 @@
     "pyke-bloodharbor-ripper-185": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1484,8 +1484,8 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_200w.jpg",
         "low": null,
@@ -1499,8 +1499,8 @@
     "reksai-void-burrower-187": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1551,8 +1551,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689191_200w.jpg",
         "low": 1349.0,
@@ -1566,8 +1566,8 @@
     "renata-glasc-chem-baroness-201": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1650,8 +1650,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689182_200w.jpg",
         "low": 1999.99,
@@ -1665,8 +1665,8 @@
     "renekton-butcher-of-the-sands-141": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1676,8 +1676,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722820_200w.jpg",
         "low": 1799.99,
@@ -1691,8 +1691,8 @@
     "rengar-pridestalker-183": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1711,8 +1711,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696698_200w.jpg",
         "low": 2400.0,
@@ -1731,8 +1731,8 @@
     "rumble-mechanized-menace-181": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1775,8 +1775,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4234.05,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689192_200w.jpg",
         "low": 2150.0,
@@ -1795,8 +1795,8 @@
     "sett-the-boss-269": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1855,8 +1855,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689177_200w.jpg",
         "low": 1799.69,
@@ -1870,8 +1870,8 @@
     "shen-eye-of-twilight-147": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1881,8 +1881,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2300.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722829_200w.jpg",
         "low": 2300.0,
@@ -1896,8 +1896,8 @@
     "sivir-battle-mistress-203": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1948,8 +1948,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689193_200w.jpg",
         "low": 3763.6,
@@ -1963,8 +1963,8 @@
     "teemo-swift-scout-263": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1991,8 +1991,8 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 7500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689174_200w.jpg",
         "low": 6500.0,
@@ -2006,8 +2006,8 @@
     "vex-gloomist-193": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2026,8 +2026,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 1981.09,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696700_200w.jpg",
         "low": 1981.09,
@@ -2041,8 +2041,8 @@
     "vi-piltover-enforcer-187": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -2052,8 +2052,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696701_200w.jpg",
         "low": 2800.0,
@@ -2067,8 +2067,8 @@
     "viktor-herald-of-the-arcane-265": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2143,8 +2143,8 @@
         "volume": "2 sales per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689175_200w.jpg",
         "low": 2500.0,
@@ -2158,8 +2158,8 @@
     "volibear-relentless-storm-249": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2194,8 +2194,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689167_200w.jpg",
         "low": 2599.99,
@@ -2210,8 +2210,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689172_200w.jpg",
         "low": 5500.0,
@@ -2225,8 +2225,8 @@
     "zed-master-of-shadows-143": {
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-14",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15",
+        "fetched": "2026-12-15",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2245,8 +2245,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-14T20:06:31+0000",
-        "fetched": "2026-12-14",
+        "as_of": "2026-12-15T20:10:36+0000",
+        "fetched": "2026-12-15",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722830_200w.jpg",
         "low": null,
@@ -2263,23 +2263,23 @@
       "tcgplayer": null
     }
   },
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sources": {
     "pricecharting": {
       "allowed": true,
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": {},
-      "fetched": 0,
+      "fetched": 45,
       "ok": true,
-      "skipped_fresh": 45
+      "skipped_fresh": 0
     },
     "tcgplayer": {
-      "as_of": "2026-12-14T20:06:31+0000",
-      "checked": "2026-12-14",
+      "as_of": "2026-12-15T20:10:36+0000",
+      "checked": "2026-12-15",
       "errors": [],
       "ok": true,
       "products": 49
     }
   },
-  "updated_at": "2026-12-14T22:00:44Z"
+  "updated_at": "2026-12-15T23:46:50Z"
 }
