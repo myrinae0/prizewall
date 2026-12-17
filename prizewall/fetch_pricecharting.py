@@ -11,6 +11,7 @@ import html as _html
 import os
 import re
 import time
+import urllib.parse
 import urllib.robotparser
 
 from . import common
@@ -22,6 +23,8 @@ MIN_DELAY = 2.0
 CACHE_TTL = 20 * 3600
 MAX_SALES = 10
 MATCH_RE = re.compile(r"metal|plated|prize\s*wall", re.I)
+EBAY_HOSTS = ("ebay.com", "www.ebay.com")
+EBAY_ITEM_PATH = re.compile(r"/itm/(?:[^/]+/)?([0-9]{6,20})/?")
 
 
 def page_url(slug):
@@ -39,10 +42,32 @@ def _clean(text):
     return re.sub(r"\s+", " ", _html.unescape(text)).strip()
 
 
+def ebay_item_url(href):
+    """A clean https://www.ebay.com/itm/<id> link from a sale's href, or None.
+
+    PriceCharting links each eBay sale to its listing with affiliate tracking
+    parameters; those are dropped. Anything that isn't an ebay.com item page
+    (other sites, redirectors, search pages) gives None.
+    """
+    if not href:
+        return None
+    try:
+        parts = urllib.parse.urlsplit(_html.unescape(href).strip())
+        host = (parts.hostname or "").lower()
+    except ValueError:
+        return None
+    if parts.scheme not in ("http", "https") or host not in EBAY_HOSTS or parts.username or parts.port:
+        return None
+    m = EBAY_ITEM_PATH.fullmatch(parts.path)
+    return "https://www.ebay.com/itm/" + m.group(1) if m else None
+
+
 def parse_page(page):
     """Parse a PriceCharting product page.
 
-    Returns {"title", "ungraded", "sales": [{"date","price","source","title","matches"}], "volume"}.
+    Returns {"title", "ungraded", "volume",
+             "sales": [{"date","price","best_offer","source","title","matches","url"}]}.
+    "url" is the sale's clean eBay item link, or None when there isn't one.
     "ungraded" is PriceCharting's ungraded value (based on completed sales).
     """
     out = {"title": None, "ungraded": None, "sales": [], "volume": None}
@@ -68,6 +93,7 @@ def parse_page(page):
             title_text = _clean(title.group(1)) if title else ""
             title_text = re.sub(r"\s*\[(?:eBay|TCGPlayer)\]\s*$", "", title_text, flags=re.I)
             source = {"ebay": "eBay", "tcgplayer": "TCGplayer"}.get(row.group(1), row.group(1))
+            href = re.search(r'<a\b[^>]*?\bhref="([^"]*)"', title.group(1)) if title else None
             out["sales"].append({
                 "date": date.group(1),
                 "price": _money(price.group(2)),
@@ -75,6 +101,7 @@ def parse_page(page):
                 "source": source,
                 "title": title_text[:160],
                 "matches": bool(MATCH_RE.search(title_text)),
+                "url": ebay_item_url(href.group(1)) if href and source == "eBay" else None,
             })
     vol = re.search(r'data-show-tab="completed-auctions-used">\s*<span[^>]*>volume:(?:&nbsp;|\s)*</span>\s*<a[^>]*>(.*?)</a>',
                     page, re.S)

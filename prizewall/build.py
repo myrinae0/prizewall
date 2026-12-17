@@ -10,13 +10,14 @@ import html
 import os
 import shutil
 
-from . import common, update
+from . import common, fetch_pricecharting, update
 
 CNAME = "prizewall.chimaek.io"
 HISTORY_DAYS = 90
 STATIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 SET_ORDER = ["Proving Grounds", "Origins", "Spiritforged", "Unleashed", "Vendetta", "Radiance"]
 CURRENCY_SIGN = {"USD": "$", "EUR": "€", "GBP": "£"}
+EBAY_SHOWN = 3
 
 
 def esc(text):
@@ -66,6 +67,40 @@ def best_estimate(rec):
     if pool:
         return min(pool, key=lambda a: a["value"])
     return None
+
+
+def ebay_sold(pc):
+    """The newest eBay sales of the metal card itself, newest first (at most 3).
+
+    Only sales whose listing title looks like the metal card count. They are shown
+    even when the PriceCharting page is flagged unreliable: that flag is about the
+    page's mixed-in sales of other cards, and the title match is per sale.
+    """
+    sales = [s for s in (pc or {}).get("sales") or []
+             if s.get("matches") and s.get("source") == "eBay" and s.get("price") is not None]
+    return sorted(sales, key=lambda s: s.get("date") or "", reverse=True)[:EBAY_SHOWN]
+
+
+def ebay_sale_url(sale, pc):
+    """The sale's eBay listing, else the card's PriceCharting page."""
+    return fetch_pricecharting.ebay_item_url(sale.get("url")) or (pc or {}).get("url")
+
+
+def render_ebay(pc):
+    sales = ebay_sold(pc)
+    if not sales:
+        return _nodata()
+    lines = []
+    for s in sales:
+        text = '<span class="price">%s</span> <span class="when">\u00b7 %s</span>' % (
+            esc(money(s["price"])), esc(s.get("date") or ""))
+        url = ebay_sale_url(s, pc)
+        if url:
+            text = '<a href="%s" rel="noopener" title="%s">%s</a>' % (esc(url), esc(s.get("title") or ""), text)
+        if s.get("best_offer"):
+            text += " " + _tag("best offer", "muted-tag")
+        lines.append('<div class="ebay-sale">%s</div>' % text)
+    return '<div class="sub">%s eBay %s</div>%s' % (_tag("sold", "sale"), _stale(pc), "".join(lines))
 
 
 def load_history(paths, end_date, days=HISTORY_DAYS):
@@ -218,6 +253,8 @@ def render_row(card, rec, history, end_date):
     else:
         p_html = _nodata()
     cells.append('<td class="c-pc" data-label="PriceCharting">%s</td>' % p_html)
+    ebay = ebay_sold(pc)
+    cells.append('<td class="c-ebay" data-label="eBay sold">%s</td>' % render_ebay(pc))
 
     if manual:
         items = []
@@ -261,6 +298,7 @@ def render_row(card, rec, history, end_date):
         "data-tm": num(tcg.get("market")),
         "data-tl": num(tcg.get("low")),
         "data-pc": num(pc.get("ungraded") if pc.get("reliable", True) else None),
+        "data-ebay": num(ebay[0]["price"] if ebay else None),
         "data-man": num(manual_val),
     }
     attr = " ".join('%s="%s"' % (k, esc(v)) for k, v in attrs.items())
@@ -348,6 +386,7 @@ PAGE = """<!doctype html>
       <th class="c-tm" data-sort="tm">TCGplayer market</th>
       <th class="c-tl" data-sort="tl">TCGplayer low ask</th>
       <th class="c-pc" data-sort="pc">PriceCharting</th>
+      <th class="c-ebay" data-sort="ebay">eBay sold</th>
       <th class="c-man" data-sort="man">Manual</th>
       <th class="c-trend">Trend</th>
       <th class="c-links">Links</th>
@@ -361,7 +400,7 @@ PAGE = """<!doctype html>
     <h2>About</h2>
     <p>Prices come from TCGplayer (via tcgcsv.com) and PriceCharting, updated daily. Asking prices are not sales. Not affiliated with Riot Games.</p>
     <p><b>Best estimate</b> is one number, never an average: TCGplayer market price (from TCGplayer sales), else the PriceCharting ungraded price (from eBay and TCGplayer sales), else the newest manual sale, else the lowest asking price. Its label says which. <span class="tag sale">sale</span> numbers come from completed sales; <span class="tag ask">ask</span> numbers are listings nobody has paid yet. <span class="tag stale">stale</span> means the last check failed and the number is the last one we had. Manual prices are added by hand for cards the trackers don't list, in their own currency. Trend lines show the TCGplayer market price.</p>
-    <p>PriceCharting prices are &copy; PriceCharting and link to <a href="https://www.pricecharting.com/" rel="noopener">pricecharting.com</a>. Some PriceCharting pages mix in sales of cheaper non-metal promos of the same Legend; those are marked unreliable and left out of the best estimate. Card images are TCGplayer's. Where TCGplayer has no photo of a metal card yet, the picture is the same Legend's regular card (same art, different finish), labeled "regular art".</p>
+    <p>PriceCharting prices are &copy; PriceCharting and link to <a href="https://www.pricecharting.com/" rel="noopener">pricecharting.com</a>. Some PriceCharting pages mix in sales of cheaper non-metal promos of the same Legend; those are marked unreliable and left out of the best estimate. <b>eBay sold</b> lists up to 3 of the newest eBay sales from PriceCharting's sales list whose listing title looks like the metal card (even on an unreliable page), each linked to its eBay listing (or the PriceCharting page when there is no listing link); <span class="tag muted-tag">best offer</span> means the seller accepted an offer below the listed price, and the price shown is the accepted price as PriceCharting reports it. Card images are TCGplayer's. Where TCGplayer has no photo of a metal card yet, the picture is the same Legend's regular card (same art, different finish), labeled "regular art".</p>
     <p class="muted">{tcg_line}. {pc_line}.</p>
     <p class="credit">by myrinae</p>
   </section>
@@ -418,6 +457,9 @@ def build(paths=None, log=print):
             "tcgplayer": rec.get("tcgplayer"), "image_fallback": rec.get("image_fallback"),
             "pricecharting": public_pricecharting(rec.get("pricecharting"), card),
             "manual": rec.get("manual") or [], "best_estimate": best_estimate(rec),
+            "ebay_sold": [{"date": s.get("date"), "price": s.get("price"), "best_offer": bool(s.get("best_offer")),
+                           "title": s.get("title"), "url": ebay_sale_url(s, rec.get("pricecharting"))}
+                          for s in ebay_sold(rec.get("pricecharting"))],
         })
     common.write_json(os.path.join(paths.site, "data", "latest.json"), public, compact=True)
     common.write_json(os.path.join(paths.site, "data", "history.json"), site_history(history), compact=True)

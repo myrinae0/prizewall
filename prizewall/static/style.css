@@ -73,6 +73,11 @@ th[aria-sort="ascending"]::after { content: " \25B2"; }
 .tag.ask { background: var(--ask-bg); color: var(--ask-fg); }
 .tag.stale, .tag.warn { background: var(--stale-bg); color: var(--stale-fg); }
 .tag.muted-tag { background: var(--line); color: var(--muted); }
+.ebay-sale { margin-top: 3px; line-height: 1.3; }
+.ebay-sale a { text-decoration: none; }
+.ebay-sale a:hover, .ebay-sale a:focus { text-decoration: underline; }
+.ebay-sale .price { font-size: 0.88rem; }
+.ebay-sale .when { font-size: 0.75rem; white-space: nowrap; }
 .c-links a { display: inline-block; margin-right: 8px; white-space: nowrap; }
 .spark { display: block; }
 .spark.up { color: var(--up); } .spark.down { color: var(--down); } .spark.flat { color: var(--flat); }
@@ -93,7 +98,7 @@ table.range-90 .d30, table.range-30 .d90 { display: none; }
   }
   tbody tr[hidden] { display: none; }
   td { border: 0; padding: 3px 0; grid-column: 2; }
-  td.c-img { grid-column: 1; grid-row: 1 / span 9; }
+  td.c-img { grid-column: 1; grid-row: 1 / span 10; }
   td[data-label]:not([data-label=""]):not(.c-name)::before {
     content: attr(data-label); display: block; font-size: 0.7rem; text-transform: uppercase;
     letter-spacing: 0.04em; color: var(--muted);
@@ -106,14 +111,20 @@ table.range-90 .d30, table.range-30 .d90 { display: none; }
 html { scrollbar-gutter: stable; }
 #shown { min-width: 9em; text-align: right; }
 @media (min-width: 761px) {
-  table { table-layout: fixed; }
+  /* Below this the table scrolls sideways inside its box instead of squeezing
+     PriceCharting to nothing. It still fits a 1280px window with a scrollbar. */
+  table { table-layout: fixed; min-width: 1230px; }
   th { white-space: normal; vertical-align: bottom; }
-  .c-img { width: 68px; }
-  .c-name { width: 180px; }
-  .c-set { width: 100px; }
-  .c-est { width: 150px; }
-  .c-tm, .c-tl { width: 120px; }
-  .c-man { width: 95px; }
+  /* The 1280px wrap leaves 1246px: the fixed columns take 1110px and
+     PriceCharting (no width) gets the rest, at least 120px. */
+  th, td { padding-left: 8px; padding-right: 8px; }
+  .c-img { width: 64px; }
+  .c-name { width: 160px; }
+  .c-set { width: 96px; }
+  .c-est { width: 128px; }
+  .c-tm, .c-tl { width: 104px; }
+  .c-ebay { width: 150px; }
+  .c-man { width: 92px; }
   .c-trend { width: 100px; }
-  .c-links { width: 120px; }
+  .c-links { width: 112px; }
 }

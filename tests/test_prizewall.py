@@ -228,6 +228,29 @@ class TestPriceCharting(unittest.TestCase):
         self.assertEqual(len(res["results"]), 2)
         self.assertEqual(sleeps, [2.0])  # waited between the two page requests
 
+    def test_sale_links_are_clean_ebay_items(self):
+        jay = fetch_pricecharting.parse_page(fixture("pricecharting_jayce.html"))
+        self.assertEqual(jay["sales"][0]["url"], "https://www.ebay.com/itm/257696014760")
+        annie = fetch_pricecharting.parse_page(fixture("pricecharting_annie.html"))
+        self.assertIsNone(annie["sales"][0]["url"])  # TCGplayer sale: no eBay link
+        ok = fetch_pricecharting.ebay_item_url
+        self.assertEqual(ok("https://www.ebay.com/itm/147533782493?nordt=true&amp;rt=nc&amp;campid=5338783773"),
+                         "https://www.ebay.com/itm/147533782493")
+        self.assertEqual(ok("http://ebay.com/itm/Ahri-Metal-Prize-Wall/147533782493/"),
+                         "https://www.ebay.com/itm/147533782493")
+        for bad in (None, "", "javascript:alert(1)", "/itm/147533782493",
+                    "https://www.ebay.com.evil.com/itm/147533782493",
+                    "https://evil.com/www.ebay.com/itm/147533782493",
+                    "https://www.ebay.com@evil.com/itm/147533782493",
+                    "https://user@www.ebay.com/itm/147533782493",
+                    "https://www.ebay.com:8443/itm/147533782493",
+                    "https://rover.ebay.com/rover/1/711-53200-19255-0/1?mpre=https%3A%2F%2Fwww.ebay.com%2Fitm%2F147533782493",
+                    "https://www.pricecharting.com/redirect?u=https://www.ebay.com/itm/147533782493",
+                    "https://www.ebay.com/sch/i.html?_nkw=ahri+metal",
+                    "https://www.ebay.com/itm/not-a-number",
+                    "https://www.ebay.co.uk/itm/147533782493"):
+            self.assertIsNone(ok(bad), bad)
+
     def test_unreadable_robots_skips_source(self):
         res = fetch_pricecharting.fetch([SAMPLE_CARDS[0]], get=fake_get_factory(fail=("robots.txt",)))
         self.assertFalse(res["allowed"])
@@ -412,7 +435,9 @@ class TestBuild(TempRepo):
         page = self.build_site(run_update=False)
         row = page[page.index('data-id="riven-the-exile-149"'):]
         row = row[:row.index("</tr>")]
-        self.assertEqual(row.count("no data"), 6)
+        self.assertEqual(row.count("no data"), 7)
+        self.assertIn('<td class="c-ebay" data-label="eBay sold"><span class="nodata">no data</span></td>', row)
+        self.assertIn('data-ebay=""', row)
         self.assertNotIn("$", row)
 
     def test_unreliable_pricecharting_not_used_for_estimate(self):
@@ -441,20 +466,103 @@ class TestBuild(TempRepo):
         row = row[:row.index("</tr>")]
         self.assertIn("Unreliable", row)
         self.assertNotIn("13.47", row)
-        self.assertNotIn("13.65", row)
+        pc_cell = self.cell(row, "c-pc")
+        self.assertNotIn("13.65", pc_cell)
         self.assertIn("PriceCharting</a>", row)
+        # The title-matched eBay sale still shows in its own column.
+        self.assertIn("$13.65", self.cell(row, "c-ebay"))
         pub = common.read_json(os.path.join(self.paths.site, "data", "latest.json"))
         mf = [c for c in pub["cards"] if c["id"] == cid][0]
         self.assertIsNone(mf["pricecharting"]["ungraded"])
         self.assertEqual(mf["pricecharting"]["sales"], [])
+        self.assertEqual([e["price"] for e in mf["ebay_sold"]], [13.65])
         with open(os.path.join(self.paths.site, "data", "latest.json")) as fh:
             raw = fh.read()
         self.assertNotIn("13.47", raw)
-        self.assertNotIn("13.65", raw)
 
     def row(self, page, cid):
         row = page[page.index('data-id="%s"' % cid):]
         return row[:row.index("</tr>")]
+
+    def cell(self, row, cls):
+        cell = row[row.index('<td class="%s"' % cls):]
+        return cell[:cell.index("</td>")]
+
+    def test_ebay_sold_column(self):
+        cards = [card("Ahri, Nine-Tailed Fox", "255/298", "Origins", 689170, "ahri-prizewall-255",
+                      pricecharting_reliable=False, pricecharting_note="mixes in the regular promo")]
+        common.write_json(self.paths.cards, {"cards": cards})
+        common.write_json(self.paths.manual, {"entries": []})
+        cid = cards[0]["id"]
+        pc_url = "https://www.pricecharting.com/game/riftbound-promo/ahri-prizewall-255"
+
+        def sale(date, price, matches=True, source="eBay", url=None, best_offer=False, title="Ahri Plated Metal Prizewall"):
+            return {"date": date, "price": price, "source": source, "title": title, "matches": matches,
+                    "best_offer": best_offer, "url": url}
+        sales = [
+            sale("2026-07-19", 12500.0, url="https://www.ebay.com/itm/111111111"),
+            sale("2026-09-18", 391.1, matches=False, url="https://www.ebay.com/itm/999999999"),  # regular promo
+            sale("2026-08-01", 4418.48, source="TCGplayer"),
+            sale("2026-07-24", 15500.0, best_offer=True, url="https://www.ebay.com/itm/222222222?campid=5338783773"),
+            sale("2026-07-24", 13424.34, url="https://evil.example/itm/333333333",
+                 title='Ahri <b>"Metal"</b> & Prizewall'),
+            sale("2026-07-10", 9000.0, url="https://www.ebay.com/itm/444444444"),
+        ]
+        common.write_json(self.paths.latest, {"date": "2026-12-17", "updated_at": "2026-12-17T00:00:00Z",
+                                              "sources": {}, "cards": {cid: {
+            "tcgplayer": None,
+            "pricecharting": {"ungraded": 391.1, "reliable": False, "note": "mixes in the regular promo",
+                              "as_of": "2026-12-17", "stale": False, "url": pc_url, "sales": sales}}}})
+        page = self.build_site(run_update=False)
+        self.assertIn('<th class="c-ebay" data-sort="ebay">eBay sold</th>', page)
+        self.assertLess(page.index('<th class="c-pc"'), page.index('<th class="c-ebay"'))
+        row = self.row(page, cid)
+        self.assertIn('data-ebay="15500.00"', row)  # newest matched eBay sale
+        self.assertIn("Unreliable", self.cell(row, "c-pc"))
+        self.assertNotIn("$", self.cell(row, "c-pc"))
+        ebay = self.cell(row, "c-ebay")
+        self.assertIn('data-label="eBay sold"', ebay)
+        prices = re.findall(r'<span class="price">([^<]*)</span>', ebay)
+        self.assertEqual(prices, ["$15,500.00", "$13,424.34", "$12,500.00"])  # newest 3 matched eBay sales
+        self.assertNotIn("391.10", ebay)  # unmatched (regular promo)
+        self.assertNotIn("4,418.48", ebay)  # TCGplayer
+        self.assertNotIn("9,000.00", ebay)  # 4th newest
+        self.assertIn('<a href="https://www.ebay.com/itm/222222222" rel="noopener"', ebay)  # tracking dropped
+        self.assertIn('<a href="https://www.ebay.com/itm/111111111" rel="noopener"', ebay)
+        self.assertNotIn("evil.example", ebay)
+        self.assertIn('<a href="%s" rel="noopener" title="Ahri &lt;b&gt;&quot;Metal&quot;&lt;/b&gt; &amp; Prizewall">' % pc_url,
+                      ebay)  # non-eBay link falls back to the PriceCharting page
+        self.assertNotIn("<b>", ebay)
+        self.assertIn("$15,500.00</span> <span class=\"when\">\u00b7 2026-07-24</span></a> " + build._tag("best offer", "muted-tag"), ebay)
+        self.assertEqual(ebay.count("best offer"), 1)
+        pub = common.read_json(os.path.join(self.paths.site, "data", "latest.json"))
+        got = [c for c in pub["cards"] if c["id"] == cid][0]["ebay_sold"]
+        self.assertEqual([(e["price"], e["url"], e["best_offer"]) for e in got], [
+            (15500.0, "https://www.ebay.com/itm/222222222", True), (13424.34, pc_url, False),
+            (12500.0, "https://www.ebay.com/itm/111111111", False)])
+
+    def test_ebay_sold_from_fetched_page(self):
+        page = self.build_site()
+        jay = self.row(page, "jayce-defender-of-tomorrow-149")
+        self.assertIn('data-ebay="2617.68"', jay)
+        self.assertIn('<a href="https://www.ebay.com/itm/257696014760" rel="noopener"', self.cell(jay, "c-ebay"))
+        annie = self.row(page, "annie-dark-child-17")  # only a TCGplayer sale
+        self.assertIn("no data", self.cell(annie, "c-ebay"))
+
+    def test_desktop_columns_fit_the_wrap(self):
+        with open(os.path.join(os.path.dirname(build.__file__), "static", "style.css"), encoding="utf-8") as fh:
+            css = fh.read()
+        desk = css[css.index("@media (min-width: 761px)"):]
+        widths = dict(re.findall(r"\.(c-[a-z]+)(?:, \.c-[a-z]+)? \{ width: ([0-9]+)px; \}", desk))
+        widths["c-tl"] = widths["c-tm"]
+        self.assertIn("c-ebay", widths)
+        self.assertNotIn("c-pc", widths)  # the flexible column
+        fixed = sum(int(v) for v in widths.values())
+        min_width = int(re.search(r"table \{ table-layout: fixed; min-width: ([0-9]+)px; \}", desk).group(1))
+        self.assertGreaterEqual(min_width - fixed, 120)  # PriceCharting never squeezed below 120px
+        # Fits a 1280px window even with a 15px scrollbar: no sideways scroll at 1280+.
+        self.assertLessEqual(min_width, 1280 - 15 - 2 * 16 - 2)
+        self.assertIn("grid-row: 1 / span 10", css)
 
     def test_available_filter_lists_latest_three_sets(self):
         page = self.build_site()
