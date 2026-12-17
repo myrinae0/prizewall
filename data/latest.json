@@ -2734,9 +2734,9 @@
       "allowed": true,
       "checked": "2026-12-17",
       "errors": {},
-      "fetched": 45,
+      "fetched": 0,
       "ok": true,
-      "skipped_fresh": 0
+      "skipped_fresh": 45
     },
     "tcgplayer": {
       "as_of": "2026-12-16T20:06:25+0000",
@@ -2746,5 +2746,5 @@
       "products": 49
     }
   },
-  "updated_at": "2026-12-17T14:03:32Z"
+  "updated_at": "2026-12-17T14:04:47Z"
 }
