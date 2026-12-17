@@ -456,6 +456,15 @@ class TestBuild(TempRepo):
         row = page[page.index('data-id="%s"' % cid):]
         return row[:row.index("</tr>")]
 
+    def test_available_filter_lists_latest_three_sets(self):
+        page = self.build_site()
+        sets = [s for s in build.SET_ORDER if 'data-set="%s"' % s in page]
+        self.assertGreaterEqual(len(sets), 3)
+        self.assertIn('<option value="@available" data-sets="%s">Available (latest 3 sets)</option>'
+                      % "|".join(sets[-3:]), page)
+        js = open(os.path.join(os.path.dirname(build.__file__), "static", "app.js")).read()
+        self.assertIn('getAttribute("data-sets")', js)
+
     def test_fallback_image_rendered(self):
         page = self.build_site()
         self.assertIn("function pwFallback(img)", page[:page.index("</head>")])

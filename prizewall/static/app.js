@@ -41,10 +41,12 @@
   function filterRows() {
     var term = (q.value || "").trim().toLowerCase();
     var set = setSel.value;
+    // "@available" = the latest sets, listed in the option's data-sets.
+    var sets = set.charAt(0) === "@" ? (setSel.options[setSel.selectedIndex].getAttribute("data-sets") || "").split("|") : null;
     var n = 0;
     rows.forEach(function (r) {
       var ok = (!term || r.getAttribute("data-name").indexOf(term) !== -1) &&
-               (!set || r.getAttribute("data-set") === set);
+               (!set || (sets ? sets.indexOf(r.getAttribute("data-set")) !== -1 : r.getAttribute("data-set") === set));
       r.hidden = !ok;
       if (ok) n++;
     });
