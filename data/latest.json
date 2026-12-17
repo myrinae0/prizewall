@@ -1,10 +1,16 @@
 {
   "cards": {
     "ahri-nine-tailed-fox-255": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653053_200w.jpg",
+        "number": "255/298",
+        "product_name": "Ahri, Nine-Tailed Fox",
+        "tcgplayer_id": 653053
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "PriceCharting's page mixes in sales of the cheap regular Ahri promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -96,7 +102,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 12500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689170_200w.jpg",
         "low": 12500.0,
@@ -108,11 +114,17 @@
       }
     },
     "akali-rogue-assassin-139": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706094_200w.jpg",
+        "number": "139/166",
+        "product_name": "Akali, Rogue Assassin",
+        "tcgplayer_id": 706094
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722791_200w.jpg",
         "low": 7000.0,
@@ -124,10 +136,16 @@
       }
     },
     "ambessa-matriarch-of-war-153": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706060_200w.jpg",
+        "number": "153/166",
+        "product_name": "Ambessa, Matriarch of War",
+        "tcgplayer_id": 706060
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -155,7 +173,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722793_200w.jpg",
         "low": 2000.0,
@@ -167,10 +185,16 @@
       }
     },
     "annie-dark-child-17": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653152_200w.jpg",
+        "number": "017/024",
+        "product_name": "Annie, Dark Child (Starter)",
+        "tcgplayer_id": 653152
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -190,7 +214,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4350.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_200w.jpg",
         "low": 4350.0,
@@ -202,10 +226,16 @@
       }
     },
     "azir-emperor-of-the-sands-197": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/663440_200w.jpg",
+        "number": "197/221",
+        "product_name": "Azir, Emperor of the Sands",
+        "tcgplayer_id": 663440
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -257,7 +287,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2650.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_200w.jpg",
         "low": 2000.0,
@@ -269,10 +299,16 @@
       }
     },
     "darius-hand-of-noxus-253": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653051_200w.jpg",
+        "number": "253/298",
+        "product_name": "Darius, Hand of Noxus",
+        "tcgplayer_id": 653051
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -300,7 +336,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689169_200w.jpg",
         "low": 2800.0,
@@ -312,10 +348,16 @@
       }
     },
     "diana-scorn-of-the-moon-197": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684103_200w.jpg",
+        "number": "197/219",
+        "product_name": "Diana, Scorn of the Moon",
+        "tcgplayer_id": 684103
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -335,7 +377,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696689_200w.jpg",
         "low": 3500.0,
@@ -347,10 +389,16 @@
       }
     },
     "draven-glorious-executioner-185": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/663442_200w.jpg",
+        "number": "185/221",
+        "product_name": "Draven, Glorious Executioner",
+        "tcgplayer_id": 663442
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -370,7 +418,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4166.83,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_200w.jpg",
         "low": 2000.95,
@@ -382,20 +430,38 @@
       }
     },
     "ekko-boy-who-shattered-time-139": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722293_200w.jpg",
+        "number": "139/167",
+        "product_name": "Ekko, Boy Who Shattered Time",
+        "tcgplayer_id": 722293
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "evelynn-agonys-embrace-153": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722844_200w.jpg",
+        "number": "153/167",
+        "product_name": "Evelynn, Agony's Embrace",
+        "tcgplayer_id": 722844
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "ezreal-prodigal-explorer-199": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664927_200w.jpg",
+        "number": "199/221",
+        "product_name": "Ezreal, Prodigal Explorer",
+        "tcgplayer_id": 664927
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -415,7 +481,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_200w.jpg",
         "low": 2499.2,
@@ -427,10 +493,16 @@
       }
     },
     "fiora-grand-duelist-205": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664928_200w.jpg",
+        "number": "205/221",
+        "product_name": "Fiora, Grand Duelist",
+        "tcgplayer_id": 664928
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -450,7 +522,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_200w.jpg",
         "low": 1600.0,
@@ -462,10 +534,16 @@
       }
     },
     "garen-might-of-demacia-23": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653158_200w.jpg",
+        "number": "023/024",
+        "product_name": "Garen, Might of Demacia (Starter)",
+        "tcgplayer_id": 653158
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -485,7 +563,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689181_200w.jpg",
         "low": null,
@@ -497,10 +575,16 @@
       }
     },
     "irelia-blade-dancer-195": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/663441_200w.jpg",
+        "number": "195/221",
+        "product_name": "Irelia, Blade Dancer",
+        "tcgplayer_id": 663441
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -536,7 +620,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_200w.jpg",
         "low": 5500.0,
@@ -548,10 +632,16 @@
       }
     },
     "ivern-green-father-195": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684115_200w.jpg",
+        "number": "195/219",
+        "product_name": "Ivern, Green Father",
+        "tcgplayer_id": 684115
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -562,7 +652,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1900.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696690_200w.jpg",
         "low": 1800.0,
@@ -574,15 +664,27 @@
       }
     },
     "jarvan-iv-exemplar-of-demacia-155": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722305_200w.jpg",
+        "number": "155/167",
+        "product_name": "Jarvan IV, Exemplar of Demacia",
+        "tcgplayer_id": 722305
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "jax-grandmaster-at-arms-193": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664925_200w.jpg",
+        "number": "193/221",
+        "product_name": "Jax, Grandmaster At Arms",
+        "tcgplayer_id": 664925
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -618,7 +720,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689188_200w.jpg",
         "low": 2399.99,
@@ -630,10 +732,16 @@
       }
     },
     "jayce-defender-of-tomorrow-149": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706020_200w.jpg",
+        "number": "149/166",
+        "product_name": "Jayce, Defender of Tomorrow",
+        "tcgplayer_id": 706020
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -653,7 +761,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722795_200w.jpg",
         "low": null,
@@ -665,10 +773,16 @@
       }
     },
     "jhin-virtuoso-181": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684500_200w.jpg",
+        "number": "181/219",
+        "product_name": "Jhin, Virtuoso",
+        "tcgplayer_id": 684500
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -679,7 +793,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696691_200w.jpg",
         "low": 2000.0,
@@ -691,10 +805,16 @@
       }
     },
     "jinx-loose-cannon-251": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653049_200w.jpg",
+        "number": "251/298",
+        "product_name": "Jinx, Loose Cannon",
+        "tcgplayer_id": 653049
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -714,7 +834,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689168_200w.jpg",
         "low": null,
@@ -726,10 +846,16 @@
       }
     },
     "kaisa-daughter-of-the-void-247": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653045_200w.jpg",
+        "number": "247/298",
+        "product_name": "Kai'Sa, Daughter of the Void",
+        "tcgplayer_id": 653045
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "PriceCharting's ungraded price may include a non-metal sale (far below TCGplayer).",
         "reliable": false,
         "sales": [
@@ -765,7 +891,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 15555.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689166_200w.jpg",
         "low": 8000.0,
@@ -777,10 +903,16 @@
       }
     },
     "kennen-heart-of-the-tempest-155": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706034_200w.jpg",
+        "number": "155/166",
+        "product_name": "Kennen, Heart of the Tempest",
+        "tcgplayer_id": 706034
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -800,7 +932,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722810_200w.jpg",
         "low": 1999.98,
@@ -812,10 +944,16 @@
       }
     },
     "khazix-voidreaver-201": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684104_200w.jpg",
+        "number": "201/219",
+        "product_name": "Kha'Zix, Voidreaver",
+        "tcgplayer_id": 684104
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -835,7 +973,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696692_200w.jpg",
         "low": 2400.0,
@@ -847,15 +985,27 @@
       }
     },
     "ksante-pride-of-nazumah-147": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722311_200w.jpg",
+        "number": "147/167",
+        "product_name": "K'Sante, Pride of Nazumah",
+        "tcgplayer_id": 722311
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "leblanc-deceiver-199": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684208_200w.jpg",
+        "number": "199/219",
+        "product_name": "LeBlanc, Deceiver",
+        "tcgplayer_id": 684208
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -875,7 +1025,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_200w.jpg",
         "low": 2400.0,
@@ -887,10 +1037,16 @@
       }
     },
     "lee-sin-blind-monk-257": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653055_200w.jpg",
+        "number": "257/298",
+        "product_name": "Lee Sin, Blind Monk",
+        "tcgplayer_id": 653055
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -901,7 +1057,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689171_200w.jpg",
         "low": 2999.99,
@@ -913,11 +1069,17 @@
       }
     },
     "leona-radiant-dawn-261": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653059_200w.jpg",
+        "number": "261/298",
+        "product_name": "Leona, Radiant Dawn",
+        "tcgplayer_id": 653059
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689173_200w.jpg",
         "low": 2150.0,
@@ -929,10 +1091,16 @@
       }
     },
     "lillia-bashful-bloom-189": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684102_200w.jpg",
+        "number": "189/219",
+        "product_name": "Lillia, Bashful Bloom",
+        "tcgplayer_id": 684102
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -952,7 +1120,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696694_200w.jpg",
         "low": null,
@@ -964,11 +1132,17 @@
       }
     },
     "lucian-purifier-183": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664920_200w.jpg",
+        "number": "183/221",
+        "product_name": "Lucian, Purifier",
+        "tcgplayer_id": 664920
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1299.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689189_200w.jpg",
         "low": 900.0,
@@ -980,10 +1154,16 @@
       }
     },
     "lux-lady-of-luminosity-21": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653156_200w.jpg",
+        "number": "021/024",
+        "product_name": "Lux, Lady of Luminosity (Starter)",
+        "tcgplayer_id": 653156
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "PriceCharting's ungraded price comes from a mismatched (non-metal) sale; it is not the metal card's price.",
         "reliable": false,
         "sales": [
@@ -1075,7 +1255,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689180_200w.jpg",
         "low": 4999.99,
@@ -1087,10 +1267,16 @@
       }
     },
     "master-yi-wuju-bladesman-19": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653154_200w.jpg",
+        "number": "019/024",
+        "product_name": "Master Yi, Wuju Bladesman (Starter)",
+        "tcgplayer_id": 653154
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1134,7 +1320,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 6666.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689179_200w.jpg",
         "low": 3999.99,
@@ -1146,10 +1332,16 @@
       }
     },
     "master-yi-wuju-master-191": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684620_200w.jpg",
+        "number": "191/219",
+        "product_name": "Master Yi, Wuju Master",
+        "tcgplayer_id": 684620
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1201,7 +1393,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696695_200w.jpg",
         "low": null,
@@ -1213,10 +1405,16 @@
       }
     },
     "mel-souls-reflection-151": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706112_200w.jpg",
+        "number": "151/166",
+        "product_name": "Mel, Soul's Reflection",
+        "tcgplayer_id": 706112
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1227,7 +1425,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722814_200w.jpg",
         "low": 2499.0,
@@ -1239,10 +1437,16 @@
       }
     },
     "miss-fortune-bounty-hunter-267": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653065_200w.jpg",
+        "number": "267/298",
+        "product_name": "Miss Fortune, Bounty Hunter",
+        "tcgplayer_id": 653065
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "PriceCharting's page mixes in sales of the cheap regular Miss Fortune promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -1334,7 +1538,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4164.84,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689176_200w.jpg",
         "low": 1999.99,
@@ -1346,15 +1550,27 @@
       }
     },
     "mordekaiser-iron-revenant-143": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722886_200w.jpg",
+        "number": "143/167",
+        "product_name": "Mordekaiser, Iron Revenant",
+        "tcgplayer_id": 722886
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "nasus-curator-of-the-sands-145": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706015_200w.jpg",
+        "number": "145/166",
+        "product_name": "Nasus, Curator of the Sands",
+        "tcgplayer_id": 706015
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1365,7 +1581,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722816_200w.jpg",
         "low": null,
@@ -1377,6 +1593,12 @@
       }
     },
     "orianna-lady-of-clockwork-145": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/721340_200w.jpg",
+        "number": "145/167",
+        "product_name": "Orianna, Lady of Clockwork",
+        "tcgplayer_id": 721340
+      },
       "manual": [
         {
           "card": "orianna-lady-of-clockwork-145",
@@ -1393,10 +1615,16 @@
       "tcgplayer": null
     },
     "ornn-fire-below-the-mountain-189": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664924_200w.jpg",
+        "number": "189/221",
+        "product_name": "Ornn, Fire Below the Mountain",
+        "tcgplayer_id": 664924
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1407,7 +1635,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689190_200w.jpg",
         "low": 1650.0,
@@ -1419,10 +1647,16 @@
       }
     },
     "poppy-keeper-of-the-hammer-203": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684523_200w.jpg",
+        "number": "203/219",
+        "product_name": "Poppy, Keeper of the Hammer",
+        "tcgplayer_id": 684523
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1442,7 +1676,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1550.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_200w.jpg",
         "low": 1499.95,
@@ -1454,10 +1688,16 @@
       }
     },
     "pyke-bloodharbor-ripper-185": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684619_200w.jpg",
+        "number": "185/219",
+        "product_name": "Pyke, Bloodharbor Ripper",
+        "tcgplayer_id": 684619
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1485,7 +1725,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_200w.jpg",
         "low": null,
@@ -1497,10 +1737,16 @@
       }
     },
     "reksai-void-burrower-187": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664922_200w.jpg",
+        "number": "187/221",
+        "product_name": "Rek'sai, Void Burrower",
+        "tcgplayer_id": 664922
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1552,7 +1798,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689191_200w.jpg",
         "low": 1300.0,
@@ -1564,10 +1810,16 @@
       }
     },
     "renata-glasc-chem-baroness-201": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/663439_200w.jpg",
+        "number": "201/221",
+        "product_name": "Renata Glasc, Chem-Baroness",
+        "tcgplayer_id": 663439
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1651,7 +1903,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689182_200w.jpg",
         "low": 1999.99,
@@ -1663,10 +1915,16 @@
       }
     },
     "renekton-butcher-of-the-sands-141": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706008_200w.jpg",
+        "number": "141/166",
+        "product_name": "Renekton, Butcher of the Sands",
+        "tcgplayer_id": 706008
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1677,7 +1935,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722820_200w.jpg",
         "low": 1799.99,
@@ -1689,10 +1947,16 @@
       }
     },
     "rengar-pridestalker-183": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684618_200w.jpg",
+        "number": "183/219",
+        "product_name": "Rengar, Pridestalker",
+        "tcgplayer_id": 684618
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1712,7 +1976,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696698_200w.jpg",
         "low": 2400.0,
@@ -1724,15 +1988,27 @@
       }
     },
     "riven-the-exile-149": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/723434_200w.jpg",
+        "number": "149/167",
+        "product_name": "Riven, The Exile",
+        "tcgplayer_id": 723434
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "rumble-mechanized-menace-181": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/664915_200w.jpg",
+        "number": "181/221",
+        "product_name": "Rumble, Mechanized Menace",
+        "tcgplayer_id": 664915
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1776,7 +2052,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4234.05,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689192_200w.jpg",
         "low": 2125.0,
@@ -1788,15 +2064,27 @@
       }
     },
     "seraphine-starry-eyed-songstress-151": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/721345_200w.jpg",
+        "number": "151/167",
+        "product_name": "Seraphine, Starry-Eyed Songstress",
+        "tcgplayer_id": 721345
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     },
     "sett-the-boss-269": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653067_200w.jpg",
+        "number": "269/298",
+        "product_name": "Sett, The Boss",
+        "tcgplayer_id": 653067
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1856,7 +2144,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689177_200w.jpg",
         "low": 1799.69,
@@ -1868,10 +2156,16 @@
       }
     },
     "shen-eye-of-twilight-147": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706025_200w.jpg",
+        "number": "147/166",
+        "product_name": "Shen, Eye of Twilight",
+        "tcgplayer_id": 706025
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1882,7 +2176,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2300.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722829_200w.jpg",
         "low": 2300.0,
@@ -1894,10 +2188,16 @@
       }
     },
     "sivir-battle-mistress-203": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/663438_200w.jpg",
+        "number": "203/221",
+        "product_name": "Sivir, Battle Mistress",
+        "tcgplayer_id": 663438
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1949,7 +2249,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689193_200w.jpg",
         "low": 3763.6,
@@ -1961,10 +2261,16 @@
       }
     },
     "teemo-swift-scout-263": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653061_200w.jpg",
+        "number": "263/298",
+        "product_name": "Teemo, Swift Scout",
+        "tcgplayer_id": 653061
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1992,7 +2298,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 7500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689174_200w.jpg",
         "low": 6500.0,
@@ -2004,10 +2310,16 @@
       }
     },
     "vex-gloomist-193": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684214_200w.jpg",
+        "number": "193/219",
+        "product_name": "Vex, Gloomist",
+        "tcgplayer_id": 684214
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2027,7 +2339,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 1981.09,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696700_200w.jpg",
         "low": 1750.0,
@@ -2039,10 +2351,16 @@
       }
     },
     "vi-piltover-enforcer-187": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/684475_200w.jpg",
+        "number": "187/219",
+        "product_name": "Vi, Piltover Enforcer",
+        "tcgplayer_id": 684475
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -2053,7 +2371,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696701_200w.jpg",
         "low": 2800.0,
@@ -2065,10 +2383,16 @@
       }
     },
     "viktor-herald-of-the-arcane-265": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653063_200w.jpg",
+        "number": "265/298",
+        "product_name": "Viktor, Herald of the Arcane",
+        "tcgplayer_id": 653063
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2144,7 +2468,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689175_200w.jpg",
         "low": 2500.0,
@@ -2156,10 +2480,16 @@
       }
     },
     "volibear-relentless-storm-249": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653047_200w.jpg",
+        "number": "249/298",
+        "product_name": "Volibear, Relentless Storm",
+        "tcgplayer_id": 653047
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2195,7 +2525,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689167_200w.jpg",
         "low": 2599.99,
@@ -2207,11 +2537,17 @@
       }
     },
     "yasuo-unforgiven-259": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/653057_200w.jpg",
+        "number": "259/298",
+        "product_name": "Yasuo, Unforgiven",
+        "tcgplayer_id": 653057
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689172_200w.jpg",
         "low": 5500.0,
@@ -2223,10 +2559,16 @@
       }
     },
     "zed-master-of-shadows-143": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/706058_200w.jpg",
+        "number": "143/166",
+        "product_name": "Zed, Master of Shadows",
+        "tcgplayer_id": 706058
+      },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-16",
-        "fetched": "2026-12-16",
+        "as_of": "2026-12-17",
+        "fetched": "2026-12-17",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2246,7 +2588,7 @@
       },
       "tcgplayer": {
         "as_of": "2026-12-16T20:06:25+0000",
-        "fetched": "2026-12-16",
+        "fetched": "2026-12-17",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722830_200w.jpg",
         "low": null,
@@ -2258,28 +2600,34 @@
       }
     },
     "ziggs-hexplosives-expert-141": {
+      "image_fallback": {
+        "image": "https://tcgplayer-cdn.tcgplayer.com/product/722344_200w.jpg",
+        "number": "141/167",
+        "product_name": "Ziggs, Hexplosives Expert",
+        "tcgplayer_id": 722344
+      },
       "manual": [],
       "pricecharting": null,
       "tcgplayer": null
     }
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sources": {
     "pricecharting": {
       "allowed": true,
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "errors": {},
-      "fetched": 0,
+      "fetched": 45,
       "ok": true,
-      "skipped_fresh": 45
+      "skipped_fresh": 0
     },
     "tcgplayer": {
       "as_of": "2026-12-16T20:06:25+0000",
-      "checked": "2026-12-16",
+      "checked": "2026-12-17",
       "errors": [],
       "ok": true,
       "products": 49
     }
   },
-  "updated_at": "2026-12-16T21:52:00Z"
+  "updated_at": "2026-12-17T07:11:13Z"
 }
