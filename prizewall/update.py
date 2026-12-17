@@ -114,6 +114,25 @@ def merge_tcgplayer(cards, prev, result, date):
     return out
 
 
+def merge_fallback_images(cards, prev, result):
+    """Return {card_id: regular-art record}: the same Legend's regular (non-metal) card.
+
+    The site shows its image when TCGplayer has no photo of the metal card. A card
+    with no match today keeps its last known record.
+    """
+    regulars = (result or {}).get("regulars") or []
+    out = {}
+    for card in cards:
+        cid = card["id"]
+        reg = fetch_tcgcsv.find_regular(card["title"], card.get("number"), card.get("set"), regulars)
+        if reg:
+            out[cid] = {"image": reg["image"], "product_name": reg["name"],
+                        "tcgplayer_id": reg["tcgplayer_id"], "number": reg["number"]}
+        elif prev.get(cid, {}).get("image_fallback"):
+            out[cid] = prev[cid]["image_fallback"]
+    return out
+
+
 def merge_pricecharting(cards, prev, result, date, skipped=()):
     """Return {card_id: pricecharting record}. Cards in `skipped` keep their record as is."""
     fresh = (result or {}).get("results", {})
@@ -241,9 +260,11 @@ def update(paths=None, *, offline=False, force=False, get=None, sleep=None, log=
     cards = cards_doc["cards"]
     if tcg_skipped:
         tcg_recs = {cid: rec["tcgplayer"] for cid, rec in prev.items() if rec.get("tcgplayer")}
+        fallbacks = {cid: rec["image_fallback"] for cid, rec in prev.items() if rec.get("image_fallback")}
         sources["tcgplayer"] = prev_sources.get("tcgplayer", {})
     else:
         tcg_recs = merge_tcgplayer(cards, prev, tcg, date)
+        fallbacks = merge_fallback_images(cards, prev, tcg)
         sources["tcgplayer"] = {
             "ok": tcg["ok"], "as_of": tcg["as_of"] if tcg["ok"] else prev_sources.get("tcgplayer", {}).get("as_of"),
             "checked": date, "products": len(tcg["products"]), "errors": tcg["errors"],
@@ -266,6 +287,7 @@ def update(paths=None, *, offline=False, force=False, get=None, sleep=None, log=
         cid = card["id"]
         latest["cards"][cid] = {
             "tcgplayer": tcg_recs.get(cid),
+            "image_fallback": fallbacks.get(cid),
             "pricecharting": pc_recs.get(cid),
             "manual": manual_for(manual_doc, cid),
         }

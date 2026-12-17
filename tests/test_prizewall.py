@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -37,6 +38,11 @@ def fake_get_factory(calls=None, fail=()):
             for gid in ("24528", "24343", "24552"):
                 if url.endswith("/89/%s/%s" % (gid, kind)):
                     return fixture("tcgcsv_%s_%s.json" % (kind, gid))
+        for gid in ("24819", "24344", "24698", "24560", "24439"):  # set groups: products only
+            if url.endswith("/89/%s/products" % gid):
+                return fixture("tcgcsv_products_%s.json" % gid)
+        if re.search(r"/tcgplayer/89/[0-9]+/products$", url):
+            return '{"results": []}'  # other set groups (bundles, Legacy...): nothing relevant
         if url.endswith("/robots.txt"):
             return "User-agent: *\nDisallow: /stripe-connect\nDisallow: /publish-offer\nDisallow: /buy\n"
         if "jayce-defender-of-tomorrow" in url:
@@ -128,8 +134,66 @@ class TestFilter(unittest.TestCase):
         self.assertTrue(res["ok"])
         self.assertEqual(res["as_of"], "2026-12-13T20:06:24+0000")
         self.assertIn("https://tcgcsv.com/tcgplayer/89/24528/products", calls)
-        self.assertFalse(any("/24819/" in c for c in calls))  # Radiance main set is not a promo group
+        # Radiance main set is not a promo group: its products are read for regular art, never its prices.
+        self.assertIn("https://tcgcsv.com/tcgplayer/89/24819/products", calls)
+        self.assertFalse(any("/24819/prices" in c for c in calls))
         self.assertEqual(len(res["products"]), 4)
+        self.assertEqual(res["errors"], [])
+
+
+class TestRegularArt(unittest.TestCase):
+    """The regular (non-metal) printing whose art stands in for a missing metal photo."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.regs = fetch_tcgcsv.fetch(get=fake_get_factory())["regulars"]
+
+    def pick(self, title, number, set_name):
+        reg = fetch_tcgcsv.find_regular(title, number, set_name, self.regs)
+        return reg and reg["tcgplayer_id"]
+
+    def test_plain_printing_beats_overnumbered_and_signature(self):
+        self.assertEqual(self.pick("Jayce, Defender of Tomorrow", "149/166", "Vendetta"), 706020)
+        self.assertEqual(self.pick("Ahri, Nine-Tailed Fox", "255/298", "Origins"), 653053)
+
+    def test_names_with_apostrophes(self):
+        self.assertEqual(self.pick("Kai'Sa, Daughter of the Void", "247/298", "Origins"), 653045)
+        self.assertEqual(self.pick("Kha'Zix, Voidreaver", "201/219", "Unleashed"), 684104)
+        self.assertEqual(self.pick("K'Sante, Pride of Nazumah", "147/167", "Radiance"), 722311)
+        self.assertEqual(self.pick("K’sante, Pride of Nazumah", "147/167", "Radiance"), 722311)
+
+    def test_cards_without_a_tcgplayer_product(self):
+        self.assertEqual(self.pick("Orianna, Lady of Clockwork", "145/167", "Radiance"), 721340)
+        self.assertEqual(self.pick("Ekko, Boy Who Shattered Time", "139/167", "Radiance"), 722293)
+        self.assertIsNone(self.pick("Riven, The Exile", "149/167", "Radiance"))  # not in the fixtures
+
+    def test_set_number_beats_promo_variant(self):
+        # The promo group also lists "Akali, Rogue Assassin" as 139a/166; the Vendetta 139/166 wins.
+        self.assertEqual(self.pick("Akali, Rogue Assassin", "139/166", "Vendetta"), 706094)
+        self.assertEqual(self.pick("Akali, Rogue Assassin", "", ""), 706094)  # set group over promo group
+
+    def test_starter_printing_counts_as_regular(self):
+        self.assertEqual(self.pick("Annie, Dark Child", "017/024", "Proving Grounds"), 653152)
+
+    def test_metal_and_other_printings_never_match(self):
+        names = [r["name"] for r in self.regs]
+        for bad in ("(Metal)", "(Prize Wall)", "(Best Of)", "(Overnumbered)", "(Signature)"):
+            self.assertFalse([n for n in names if bad in n], bad)
+        self.assertIsNone(fetch_tcgcsv.find_regular("Akali, Rogue Assassin", "139/166", "Vendetta", [
+            {"tcgplayer_id": 1, "name": "Akali, Rogue Assassin (Metal)", "key": "akali-rogue-assassin-metal",
+             "number": "139/166", "image": "x", "group_name": "Vendetta", "promo": False, "starter": False}]))
+
+    def test_same_set_group_beats_promo_group_with_same_number(self):
+        regs = [
+            {"tcgplayer_id": 680247, "name": "Annie, Dark Child", "key": "annie-dark-child", "number": "017/024",
+             "image": "promo.jpg", "group_name": "Riftbound Organized Play Promotional Cards",
+             "promo": True, "starter": False},
+            {"tcgplayer_id": 653152, "name": "Annie, Dark Child (Starter)", "key": "annie-dark-child",
+             "number": "017/024", "image": "starter.jpg", "group_name": "Origins: Proving Grounds",
+             "promo": False, "starter": True},
+        ]
+        got = fetch_tcgcsv.find_regular("Annie, Dark Child", "017/024", "Proving Grounds", regs)
+        self.assertEqual(got["image"], "starter.jpg")
 
 
 class TestPriceCharting(unittest.TestCase):
@@ -228,6 +292,27 @@ class TestUpdate(TempRepo):
         self.assertTrue(rec["stale"])
         annie = self.latest()["cards"]["annie-dark-child-17"]["pricecharting"]
         self.assertFalse(annie["stale"])
+
+    def test_fallback_images_saved(self):
+        self.run_update()
+        lat = self.latest()["cards"]
+        cdn = "https://tcgplayer-cdn.tcgplayer.com/product/%s_200w.jpg"
+        self.assertEqual(lat["orianna-lady-of-clockwork-145"]["image_fallback"]["image"], cdn % 721340)
+        self.assertIsNone(lat["orianna-lady-of-clockwork-145"]["tcgplayer"])  # no product: still no TCGplayer data
+        self.assertEqual(lat["ekko-boy-who-shattered-time-139"]["image_fallback"]["image"], cdn % 722293)
+        jayce = lat["jayce-defender-of-tomorrow-149"]
+        self.assertEqual(jayce["tcgplayer"]["image"], cdn % 722795)  # metal photo stays first
+        self.assertEqual(jayce["image_fallback"]["image"], cdn % 706020)
+        self.assertEqual(jayce["image_fallback"]["product_name"], "Jayce, Defender of Tomorrow")
+        self.assertEqual(lat["kaisa-daughter-of-the-void-247"]["image_fallback"]["tcgplayer_id"], 653045)
+
+    def test_fallback_images_kept_when_tcgcsv_fails_or_offline(self):
+        self.run_update()
+        first = self.latest()["cards"]["orianna-lady-of-clockwork-145"]["image_fallback"]
+        self.run_update(get=fake_get_factory(fail=("tcgcsv.com",)), force=True)
+        self.assertEqual(self.latest()["cards"]["orianna-lady-of-clockwork-145"]["image_fallback"], first)
+        update.update(self.paths, offline=True, log=lambda *_: None)
+        self.assertEqual(self.latest()["cards"]["orianna-lady-of-clockwork-145"]["image_fallback"], first)
 
     def test_merge_functions_directly(self):
         prev = {"a": {"tcgplayer": {"market": 5.0, "stale": False, "as_of": "2026-12-01"}}}
@@ -367,6 +452,44 @@ class TestBuild(TempRepo):
         self.assertNotIn("13.47", raw)
         self.assertNotIn("13.65", raw)
 
+    def row(self, page, cid):
+        row = page[page.index('data-id="%s"' % cid):]
+        return row[:row.index("</tr>")]
+
+    def test_fallback_image_rendered(self):
+        page = self.build_site()
+        self.assertIn("function pwFallback(img)", page[:page.index("</head>")])
+        cdn = "https://tcgplayer-cdn.tcgplayer.com/product/%s_200w.jpg"
+        # No metal product at all: the regular art directly, labeled.
+        ori = self.row(page, "orianna-lady-of-clockwork-145")
+        label = "Orianna, Lady of Clockwork (regular art; no photo of the metal card yet)"
+        self.assertIn('<img src="%s" alt="%s"' % (cdn % 721340, label), ori)
+        self.assertIn('title="%s"' % label, ori)
+        self.assertIn('<span class="art-note">regular art</span>', ori)
+        # Metal photo first, regular art only if it fails to load.
+        jay = self.row(page, "jayce-defender-of-tomorrow-149")
+        self.assertIn('<img src="%s" alt=""' % (cdn % 722795), jay)
+        self.assertIn('data-fallback="%s"' % (cdn % 706020), jay)
+        self.assertIn('data-fallback-title="Jayce, Defender of Tomorrow (regular art; no photo of the metal card yet)"', jay)
+        self.assertIn('onerror="pwFallback(this)"', jay)
+        self.assertIn('<span class="art-note" hidden>regular art</span>', jay)
+        # Apostrophes are escaped inside the attributes.
+        kai = self.row(page, "kaisa-daughter-of-the-void-247")
+        self.assertIn('data-fallback-title="Kai&#x27;Sa, Daughter of the Void (regular art;', kai)
+        pub = common.read_json(os.path.join(self.paths.site, "data", "latest.json"))
+        ori_pub = [c for c in pub["cards"] if c["id"] == "orianna-lady-of-clockwork-145"][0]
+        self.assertEqual(ori_pub["image_fallback"]["image"], cdn % 721340)
+
+    def test_no_image_without_metal_or_regular_art(self):
+        cards = [card("Riven, The Exile", "149/167", "Radiance", None, "")]
+        common.write_json(self.paths.cards, {"cards": cards})
+        page = self.build_site(run_update=False)
+        self.assertIn('<td class="c-img" data-label=""></td>', self.row(page, "riven-the-exile-149"))
+        rec = {"image": "https://tcgplayer-cdn.tcgplayer.com/product/1_200w.jpg"}
+        html_ = build.render_image(cards[0], rec, None)
+        self.assertNotIn("onerror", html_)  # metal photo with no regular art: unchanged markup
+        self.assertNotIn("regular art", html_)
+
     def test_default_sort_highest_first(self):
         page = self.build_site()
         self.assertLess(page.index('data-id="ahri-nine-tailed-fox-255"'), page.index('data-id="jayce-defender-of-tomorrow-149"'))
@@ -382,6 +505,8 @@ class TestPrivacy(TempRepo):
         for dirpath, dirnames, filenames in os.walk(root):
             dirnames[:] = [d for d in dirnames if d not in skip_dirs]
             for name in filenames:
+                if name in skip_dirs:
+                    continue  # in a git worktree ".git" is a file holding the main repo's local path
                 path = os.path.join(dirpath, name)
                 try:
                     with open(path, encoding="utf-8", errors="ignore") as fh:

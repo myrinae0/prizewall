@@ -1,0 +1,205 @@
+{
+ "totalItems": 6,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 653045,
+   "name": "Kai'Sa, Daughter of the Void",
+   "cleanName": "KaiSa Daughter of the Void",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653045_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653045/riftbound-league-of-legends-trading-card-game-origins-kaisa-daughter-of-the-void",
+   "modifiedOn": "2026-08-13T13:32:38.657",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "247/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653053,
+   "name": "Ahri, Nine-Tailed Fox",
+   "cleanName": "Ahri Nine Tailed Fox",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653053_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653053/riftbound-league-of-legends-trading-card-game-origins-ahri-nine-tailed-fox",
+   "modifiedOn": "2026-08-13T13:32:39.747",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "255/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653093,
+   "name": "Kai'Sa, Daughter of the Void (Overnumbered)",
+   "cleanName": "KaiSa Daughter of the Void Overnumbered",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653093_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653093/riftbound-league-of-legends-trading-card-game-origins-kaisa-daughter-of-the-void-overnumbered",
+   "modifiedOn": "2026-08-13T13:32:45.6",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "299/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653094,
+   "name": "Kai'Sa, Daughter of the Void (Signature)",
+   "cleanName": "KaiSa Daughter of the Void Signature",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653094_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653094/riftbound-league-of-legends-trading-card-game-origins-kaisa-daughter-of-the-void-signature",
+   "modifiedOn": "2026-08-13T13:32:45.74",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "299*/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653101,
+   "name": "Ahri, Nine-Tailed Fox (Overnumbered)",
+   "cleanName": "Ahri Nine Tailed Fox Overnumbered",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653101_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653101/riftbound-league-of-legends-trading-card-game-origins-ahri-nine-tailed-fox-overnumbered",
+   "modifiedOn": "2026-08-13T13:32:46.75",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "303/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653102,
+   "name": "Ahri, Nine-Tailed Fox (Signature)",
+   "cleanName": "Ahri Nine Tailed Fox Signature",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653102_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24344,
+   "url": "https://www.tcgplayer.com/product/653102/riftbound-league-of-legends-trading-card-game-origins-ahri-nine-tailed-fox-signature",
+   "modifiedOn": "2026-08-13T13:32:46.873",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "303*/298"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  }
+ ]
+}

@@ -127,6 +127,28 @@ def _stale(rec):
     return _tag("stale", "stale") if rec and rec.get("stale") else ""
 
 
+def render_image(card, tcg, fallback):
+    """The card picture: the metal card's photo, else the same Legend's regular art.
+
+    If the metal photo fails to load (TCGplayer serves 403 for products it never
+    photographed), pwFallback() swaps in the regular art and shows its label. If
+    that fails too, the empty box stays, as before.
+    """
+    metal = tcg.get("image")
+    regular = (fallback or {}).get("image")
+    if not metal and not regular:
+        return ""
+    tag = '<img src="%s" alt="%s" loading="lazy" width="48" height="67" referrerpolicy="no-referrer"%s>'
+    if not regular:
+        return tag % (esc(metal), "", "")
+    label = "%s (regular art; no photo of the metal card yet)" % card["title"]
+    extra = ' data-fallback="%s" data-fallback-title="%s" onerror="pwFallback(this)"' % (esc(regular), esc(label))
+    note = '<span class="art-note"%s>regular art</span>'
+    if metal:
+        return tag % (esc(metal), "", extra) + note % " hidden"
+    return tag % (esc(regular), esc(label), ' title="%s"%s' % (esc(label), extra)) + note % ""
+
+
 def render_row(card, rec, history, end_date):
     tcg = rec.get("tcgplayer") or {}
     pc = rec.get("pricecharting") or {}
@@ -134,9 +156,7 @@ def render_row(card, rec, history, end_date):
     est = best_estimate(rec)
     cells = []
 
-    img = tcg.get("image")
-    cells.append('<td class="c-img" data-label="">%s</td>' % (
-        '<img src="%s" alt="" loading="lazy" width="48" height="67" referrerpolicy="no-referrer">' % esc(img) if img else ""))
+    cells.append('<td class="c-img" data-label="">%s</td>' % render_image(card, tcg, rec.get("image_fallback")))
 
     badges = []
     if not card.get("confirmed", True):
@@ -273,9 +293,19 @@ def render_page(cards, latest, history, end_date):
         pc_line = "PriceCharting skipped (robots.txt could not be read or disallows it)"
     return PAGE.format(
         updated=esc(updated_date), updated_iso=esc(updated), rows=rows, set_opts=set_opts,
-        count=len(cards), tcg_line=tcg_line, pc_line=pc_line,
+        count=len(cards), tcg_line=tcg_line, pc_line=pc_line, fallback_js=FALLBACK_JS,
     )
 
+
+# In <head> so it exists before any image can fail to load. First error: swap to
+# the regular art and show its label. Second error: back to the plain empty box.
+FALLBACK_JS = (
+    'function pwFallback(img){var fb=img.getAttribute("data-fallback"),'
+    'note=img.nextElementSibling;'
+    'if(fb&&img.getAttribute("src")!==fb){img.src=fb;'
+    'img.alt=img.title=img.getAttribute("data-fallback-title");if(note)note.hidden=false;}'
+    'else{img.onerror=null;img.alt="";img.removeAttribute("title");if(note)note.hidden=true;}}'
+)
 
 PAGE = """<!doctype html>
 <html lang="en">
@@ -287,6 +317,7 @@ PAGE = """<!doctype html>
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='1' width='12' height='14' rx='2' fill='%23c8a24a'/%3E%3C/svg%3E">
+<script>{fallback_js}</script>
 </head>
 <body>
 <header class="wrap">
@@ -326,7 +357,7 @@ PAGE = """<!doctype html>
     <h2>About</h2>
     <p>Prices come from TCGplayer (via tcgcsv.com) and PriceCharting, updated daily. Asking prices are not sales. Not affiliated with Riot Games.</p>
     <p><b>Best estimate</b> is one number, never an average: TCGplayer market price (from TCGplayer sales), else the PriceCharting ungraded price (from eBay and TCGplayer sales), else the newest manual sale, else the lowest asking price. Its label says which. <span class="tag sale">sale</span> numbers come from completed sales; <span class="tag ask">ask</span> numbers are listings nobody has paid yet. <span class="tag stale">stale</span> means the last check failed and the number is the last one we had. Manual prices are added by hand for cards the trackers don't list, in their own currency. Trend lines show the TCGplayer market price.</p>
-    <p>PriceCharting prices are &copy; PriceCharting and link to <a href="https://www.pricecharting.com/" rel="noopener">pricecharting.com</a>. Some PriceCharting pages mix in sales of cheaper non-metal promos of the same Legend; those are marked unreliable and left out of the best estimate. Card images are TCGplayer's.</p>
+    <p>PriceCharting prices are &copy; PriceCharting and link to <a href="https://www.pricecharting.com/" rel="noopener">pricecharting.com</a>. Some PriceCharting pages mix in sales of cheaper non-metal promos of the same Legend; those are marked unreliable and left out of the best estimate. Card images are TCGplayer's. Where TCGplayer has no photo of a metal card yet, the picture is the same Legend's regular card (same art, different finish), labeled "regular art".</p>
     <p class="muted">{tcg_line}. {pc_line}.</p>
     <p class="credit">by myrinae</p>
   </section>
@@ -380,7 +411,8 @@ def build(paths=None, log=print):
         rec = latest["cards"].get(card["id"], {})
         public["cards"].append({
             "id": card["id"], "title": card["title"], "set": card.get("set"), "number": card.get("number"),
-            "tcgplayer": rec.get("tcgplayer"), "pricecharting": public_pricecharting(rec.get("pricecharting"), card),
+            "tcgplayer": rec.get("tcgplayer"), "image_fallback": rec.get("image_fallback"),
+            "pricecharting": public_pricecharting(rec.get("pricecharting"), card),
             "manual": rec.get("manual") or [], "best_estimate": best_estimate(rec),
         })
     common.write_json(os.path.join(paths.site, "data", "latest.json"), public, compact=True)

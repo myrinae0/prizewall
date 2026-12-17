@@ -60,6 +60,8 @@ th[aria-sort="descending"]::after { content: " \25BC"; }
 th[aria-sort="ascending"]::after { content: " \25B2"; }
 .c-img { width: 56px; }
 .c-img img { display: block; border-radius: 4px; background: var(--line); }
+.art-note { display: block; width: 48px; margin-top: 3px; font-size: 0.6rem; line-height: 1.2; text-align: center; color: var(--muted); }
+.art-note[hidden] { display: none; }
 .name { font-weight: 600; }
 .sub { font-size: 0.78rem; }
 .note { font-size: 0.78rem; color: var(--muted); margin-top: 2px; max-width: 28em; }

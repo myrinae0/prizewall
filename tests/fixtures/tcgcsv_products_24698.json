@@ -1,0 +1,238 @@
+{
+ "totalItems": 7,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 705998,
+   "name": "Akali, Deadly Weapon",
+   "cleanName": "Akali Deadly Weapon",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/705998_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/705998/riftbound-league-of-legends-trading-card-game-vendetta-akali-deadly-weapon",
+   "modifiedOn": "2026-08-12T20:30:30.987",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Epic"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "021/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Champion Unit"
+    }
+   ]
+  },
+  {
+   "productId": 706020,
+   "name": "Jayce, Defender of Tomorrow",
+   "cleanName": "Jayce Defender of Tomorrow",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706020_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/706020/riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow",
+   "modifiedOn": "2026-08-12T20:30:32.05",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "149/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 706094,
+   "name": "Akali, Rogue Assassin",
+   "cleanName": "Akali Rogue Assassin",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706094_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/706094/riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin",
+   "modifiedOn": "2026-08-12T20:30:35.983",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "139/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 706095,
+   "name": "Akali, Rogue Assassin (Overnumbered)",
+   "cleanName": "Akali Rogue Assassin Overnumbered",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/706095_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/706095/riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin-overnumbered",
+   "modifiedOn": "2026-08-12T20:30:36.237",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "189/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 707626,
+   "name": "Jayce, Defender of Tomorrow (Overnumbered)",
+   "cleanName": "Jayce Defender of Tomorrow Overnumbered",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/707626_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/707626/riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-overnumbered",
+   "modifiedOn": "2026-08-12T20:30:38.497",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "194/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 709103,
+   "name": "Jayce, Defender of Tomorrow (Signature)",
+   "cleanName": "Jayce Defender of Tomorrow Signature",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709103_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/709103/riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow-signature",
+   "modifiedOn": "2026-08-12T20:30:42.217",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "194*/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 709668,
+   "name": "Akali, Rogue Assassin (Signature)",
+   "cleanName": "Akali Rogue Assassin Signature",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/709668_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24698,
+   "url": "https://www.tcgplayer.com/product/709668/riftbound-league-of-legends-trading-card-game-vendetta-akali-rogue-assassin-signature",
+   "modifiedOn": "2026-08-12T20:30:43.967",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Showcase"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "189*/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  }
+ ]
+}

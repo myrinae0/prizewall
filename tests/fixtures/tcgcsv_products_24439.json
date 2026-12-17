@@ -1,0 +1,73 @@
+{
+ "totalItems": 2,
+ "success": true,
+ "errors": [],
+ "results": [
+  {
+   "productId": 653152,
+   "name": "Annie, Dark Child (Starter)",
+   "cleanName": "Annie Dark Child Starter",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653152_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24439,
+   "url": "https://www.tcgplayer.com/product/653152/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-annie-dark-child-starter",
+   "modifiedOn": "2026-08-12T20:22:47.55",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "017/024"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  },
+  {
+   "productId": 653154,
+   "name": "Master Yi, Wuju Bladesman (Starter)",
+   "cleanName": "Master Yi Wuju Bladesman Starter",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/653154_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24439,
+   "url": "https://www.tcgplayer.com/product/653154/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-master-yi-wuju-bladesman-starter",
+   "modifiedOn": "2026-08-12T20:22:47.627",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Rare"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "019/024"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
+  }
+ ]
+}

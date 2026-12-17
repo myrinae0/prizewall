@@ -36,6 +36,39 @@
     "note": null
    },
    "extendedData": []
+  },
+  {
+   "productId": 737234,
+   "name": "Akali, Rogue Assassin",
+   "cleanName": "Akali Rogue Assassin",
+   "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/737234_200w.jpg",
+   "categoryId": 89,
+   "groupId": 24343,
+   "url": "https://www.tcgplayer.com/product/737234/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-akali-rogue-assassin",
+   "modifiedOn": "2026-12-07T16:25:11.183",
+   "imageCount": 1,
+   "presaleInfo": {
+    "isPresale": false,
+    "releasedOn": null,
+    "note": null
+   },
+   "extendedData": [
+    {
+     "name": "Rarity",
+     "displayName": "Rarity",
+     "value": "Promo"
+    },
+    {
+     "name": "Number",
+     "displayName": "Number",
+     "value": "139a/166"
+    },
+    {
+     "name": "Card Type",
+     "displayName": "Card Type",
+     "value": "Legend"
+    }
+   ]
   }
  ]
 }

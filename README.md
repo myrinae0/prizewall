@@ -94,4 +94,4 @@ python3 -m prizewall status                         # what data we have
 python3 -m unittest discover -s tests               # tests
 ```
 
-Python 3 standard library only. The site is plain HTML, CSS and JavaScript (no framework, no CDN). Card images are hotlinked from TCGplayer's CDN.
+Python 3 standard library only. The site is plain HTML, CSS and JavaScript (no framework, no CDN). Card images are hotlinked from TCGplayer's CDN. TCGplayer has no photo of some metal cards (its image URL returns 403) and no product at all for others (the Radiance Legends), so the update job also reads the products (not prices) of every Riftbound set group on tcgcsv.com and stores the regular printing of each Legend (same name and collector number; not Overnumbered, Signature or alternate art) as `image_fallback` in `data/latest.json`. The page tries the metal photo first and swaps in that regular art if it fails to load, with the label "regular art" and the title `<name> (regular art; no photo of the metal card yet)`.
