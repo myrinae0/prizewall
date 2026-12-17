@@ -287,7 +287,7 @@ def render_page(cards, latest, history, end_date):
     set_opts = "".join('<option value="%s">%s</option>' % (esc(s), esc(s)) for s in sets)
     latest3 = [s for s in SET_ORDER if s in sets][-3:]
     if latest3:
-        set_opts = '<option value="@available" data-sets="%s">Available (latest 3 sets)</option>' % (
+        set_opts = '<option value="@available" data-sets="%s" selected>Available (latest 3 sets)</option>' % (
             esc("|".join(latest3))) + set_opts
     tcg_line = "TCGplayer data as of %s" % esc((tcg_src.get("as_of") or "unknown")[:16].replace("T", " "))
     if tcg_src and not tcg_src.get("ok", True):

@@ -100,3 +100,20 @@ table.range-90 .d30, table.range-30 .d90 { display: none; }
   }
   td.c-set { display: none; }
 }
+/* Keep the layout still when the filter, search or sort changes what's shown:
+   fixed column widths (not sized from the visible rows), a reserved slot for the
+   "N of 58 shown" count, and room kept for the scrollbar. */
+html { scrollbar-gutter: stable; }
+#shown { min-width: 9em; text-align: right; }
+@media (min-width: 761px) {
+  table { table-layout: fixed; }
+  th { white-space: normal; vertical-align: bottom; }
+  .c-img { width: 68px; }
+  .c-name { width: 180px; }
+  .c-set { width: 100px; }
+  .c-est { width: 150px; }
+  .c-tm, .c-tl { width: 120px; }
+  .c-man { width: 95px; }
+  .c-trend { width: 100px; }
+  .c-links { width: 120px; }
+}
