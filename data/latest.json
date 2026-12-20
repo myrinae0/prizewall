@@ -9,8 +9,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "PriceCharting's page mixes in sales of the cheap regular Ahri promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -111,8 +111,8 @@
         "volume": "1 sale per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 12500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689170_200w.jpg",
         "low": 12500.0,
@@ -133,8 +133,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722791_200w.jpg",
         "low": 7000.0,
@@ -154,8 +154,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -184,8 +184,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722793_200w.jpg",
         "low": 2000.0,
@@ -205,8 +205,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -226,12 +226,12 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4350.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_200w.jpg",
         "low": 3000.0,
-        "market": 2706.16,
+        "market": 3309.24,
         "mid": 3675.0,
         "product_name": "Annie, Dark Child (Metal) (Prize Wall)",
         "stale": false,
@@ -247,8 +247,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -304,8 +304,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2650.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_200w.jpg",
         "low": 2000.0,
@@ -325,8 +325,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -355,8 +355,8 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689169_200w.jpg",
         "low": 2099.99,
@@ -376,8 +376,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -397,8 +397,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696689_200w.jpg",
         "low": 3500.0,
@@ -418,8 +418,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -439,8 +439,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4166.83,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_200w.jpg",
         "low": 2000.95,
@@ -482,8 +482,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -503,8 +503,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_200w.jpg",
         "low": 2499.2,
@@ -524,8 +524,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -545,8 +545,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_200w.jpg",
         "low": 1600.0,
@@ -566,8 +566,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -587,8 +587,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689181_200w.jpg",
         "low": null,
@@ -608,8 +608,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -647,8 +647,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_200w.jpg",
         "low": 5500.0,
@@ -668,8 +668,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -679,8 +679,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1900.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696690_200w.jpg",
         "low": 1800.0,
@@ -711,8 +711,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -750,8 +750,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689188_200w.jpg",
         "low": 2399.99,
@@ -771,8 +771,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -792,8 +792,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722795_200w.jpg",
         "low": null,
@@ -813,8 +813,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -824,8 +824,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696691_200w.jpg",
         "low": 2000.0,
@@ -845,8 +845,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -866,8 +866,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 5499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689168_200w.jpg",
         "low": 5499.99,
@@ -887,8 +887,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "PriceCharting's ungraded price may include a non-metal sale (far below TCGplayer).",
         "reliable": false,
         "sales": [
@@ -918,6 +918,24 @@
             "source": "eBay",
             "title": "1x Kai'Sa - Daughter of the Void - 247/298 - Promo - Foil NM-Mint Riftbound TCG: 247/298",
             "url": "https://www.ebay.com/itm/168806011006"
+          },
+          {
+            "best_offer": true,
+            "date": "2026-10-19",
+            "matches": true,
+            "price": 148888.0,
+            "source": "eBay",
+            "title": "Riftbound METAL Holo Card Kai'sa Daughter of the Void Best Of Regional Qualifier",
+            "url": "https://www.ebay.com/itm/227473834354"
+          },
+          {
+            "best_offer": false,
+            "date": "2026-10-06",
+            "matches": false,
+            "price": 48.12,
+            "source": "eBay",
+            "title": "Kai'Sa, Daughter of the Void Foil Riftbound Organized Play Promo Card 247/298 NM 247/298",
+            "url": "https://www.ebay.com/itm/287622573935"
           }
         ],
         "stale": false,
@@ -926,8 +944,8 @@
         "volume": "2 sales per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 15555.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689166_200w.jpg",
         "low": 8000.0,
@@ -947,8 +965,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -968,8 +986,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722810_200w.jpg",
         "low": 1999.98,
@@ -989,8 +1007,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1010,8 +1028,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696692_200w.jpg",
         "low": 2400.0,
@@ -1042,8 +1060,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1063,8 +1081,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3400.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_200w.jpg",
         "low": 2350.0,
@@ -1084,8 +1102,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1095,8 +1113,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689171_200w.jpg",
         "low": 2999.99,
@@ -1117,8 +1135,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689173_200w.jpg",
         "low": 2150.0,
@@ -1138,8 +1156,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1159,8 +1177,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696694_200w.jpg",
         "low": null,
@@ -1181,8 +1199,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1299.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689189_200w.jpg",
         "low": 900.0,
@@ -1202,8 +1220,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "PriceCharting's ungraded price comes from a mismatched (non-metal) sale; it is not the metal card's price.",
         "reliable": false,
         "sales": [
@@ -1304,8 +1322,8 @@
         "volume": "1 sale per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 7000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689180_200w.jpg",
         "low": 4999.99,
@@ -1325,8 +1343,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1373,8 +1391,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 6666.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689179_200w.jpg",
         "low": 3999.99,
@@ -1394,8 +1412,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1451,8 +1469,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696695_200w.jpg",
         "low": null,
@@ -1472,8 +1490,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1483,8 +1501,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2499.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722814_200w.jpg",
         "low": 2499.0,
@@ -1504,8 +1522,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "PriceCharting's page mixes in sales of the cheap regular Miss Fortune promo; its ungraded price is not the metal card's.",
         "reliable": false,
         "sales": [
@@ -1601,13 +1619,13 @@
           }
         ],
         "stale": false,
-        "ungraded": 13.41,
+        "ungraded": 21.76,
         "url": "https://www.pricecharting.com/game/riftbound-promo/miss-fortune-bounty-hunter-prizewall-267",
         "volume": "2 sales per week"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4164.84,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689176_200w.jpg",
         "low": 1999.99,
@@ -1638,8 +1656,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1649,8 +1667,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722816_200w.jpg",
         "low": null,
@@ -1692,8 +1710,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -1703,8 +1721,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689190_200w.jpg",
         "low": 1650.0,
@@ -1724,8 +1742,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1745,8 +1763,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1550.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_200w.jpg",
         "low": 1499.95,
@@ -1766,8 +1784,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1796,8 +1814,8 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1450.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_200w.jpg",
         "low": 1450.0,
@@ -1817,8 +1835,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1874,8 +1892,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689191_200w.jpg",
         "low": 1300.0,
@@ -1895,8 +1913,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -1988,8 +2006,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689182_200w.jpg",
         "low": 1999.99,
@@ -2009,8 +2027,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -2020,8 +2038,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2000.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722820_200w.jpg",
         "low": 1799.99,
@@ -2041,8 +2059,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2062,8 +2080,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696698_200w.jpg",
         "low": 2400.0,
@@ -2094,8 +2112,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2137,13 +2155,13 @@
           }
         ],
         "stale": false,
-        "ungraded": 1412.11,
+        "ungraded": 1399.99,
         "url": "https://www.pricecharting.com/game/riftbound-promo/rumble-mechanized-menace-prize-wall-181",
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4234.05,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689192_200w.jpg",
         "low": 2125.0,
@@ -2174,8 +2192,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2240,8 +2258,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689177_200w.jpg",
         "low": 1799.69,
@@ -2261,8 +2279,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -2272,8 +2290,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2300.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722829_200w.jpg",
         "low": 1999.99,
@@ -2293,8 +2311,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2350,8 +2368,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689193_200w.jpg",
         "low": 2999.99,
@@ -2371,8 +2389,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2401,8 +2419,8 @@
         "volume": "5 sales per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 7500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689174_200w.jpg",
         "low": 6500.0,
@@ -2422,8 +2440,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2443,8 +2461,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 1925.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696700_200w.jpg",
         "low": 1750.0,
@@ -2464,8 +2482,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [],
@@ -2475,8 +2493,8 @@
         "volume": "rare"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 2800.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/696701_200w.jpg",
         "low": 2800.0,
@@ -2496,8 +2514,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2580,8 +2598,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 3763.6,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689175_200w.jpg",
         "low": 2500.0,
@@ -2601,8 +2619,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2640,8 +2658,8 @@
         "volume": "1 sale per month"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 4999.99,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689167_200w.jpg",
         "low": 2599.99,
@@ -2662,8 +2680,8 @@
       "manual": [],
       "pricecharting": null,
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": 5500.0,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/689172_200w.jpg",
         "low": 5500.0,
@@ -2683,8 +2701,8 @@
       },
       "manual": [],
       "pricecharting": {
-        "as_of": "2026-12-19",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-20",
+        "fetched": "2026-12-20",
         "note": "",
         "reliable": true,
         "sales": [
@@ -2704,8 +2722,8 @@
         "volume": "1 sale per year"
       },
       "tcgplayer": {
-        "as_of": "2026-12-18T20:04:47+0000",
-        "fetched": "2026-12-19",
+        "as_of": "2026-12-19T20:06:21+0000",
+        "fetched": "2026-12-20",
         "high": null,
         "image": "https://tcgplayer-cdn.tcgplayer.com/product/722830_200w.jpg",
         "low": null,
@@ -2728,23 +2746,23 @@
       "tcgplayer": null
     }
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sources": {
     "pricecharting": {
       "allowed": true,
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "errors": {},
       "fetched": 45,
       "ok": true,
       "skipped_fresh": 0
     },
     "tcgplayer": {
-      "as_of": "2026-12-18T20:04:47+0000",
-      "checked": "2026-12-19",
+      "as_of": "2026-12-19T20:06:21+0000",
+      "checked": "2026-12-20",
       "errors": [],
       "ok": true,
       "products": 49
     }
   },
-  "updated_at": "2026-12-19T17:46:42Z"
+  "updated_at": "2026-12-20T17:54:11Z"
 }
